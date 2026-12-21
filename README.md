@@ -14,15 +14,15 @@
 <p align="center">
   <a href="https://github.com/ArtemPak289">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=620&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=1F2328&center=true&vCenter=true&repeat=true&width=620&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" />
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=620&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=680&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=1F2328&center=true&vCenter=true&repeat=true&width=680&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=680&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" alt="Typing SVG" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <sub>Writing resilient backends in Java &amp; Go, tinkering with games and C11, leaving code cleaner than I found it.</sub>
+  <sub>Java &amp; Go backends, indie games &amp; C11 — leaving code cleaner than I found it.</sub>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
@@ -33,11 +33,13 @@
 
 Hey — I'm **Artyom** (`ArtemPak289`), a backend engineer from Tashkent with a soft spot for dark fantasy, pixel art, and systems built to endure.
 
-- › **Craft** — distributed backends in **Java 21 / Spring Boot** and **Go** (Kafka, gRPC, PostgreSQL)
-- › **Journey** — Software Engineering @ **ITPU** &amp; **School 21**; shipped FinTech BNPL workflows at **Anorbank** &amp; cloud MVPs at **Launch Lab 21**
-- › **Teaching** — mentoring on weekends at **IT Step Academy** (C#, Unity, Python) and curating **School 21** intensives
-- › **Off-duty** — tinkering with indie games, low-level C11 &amp; late-night side projects
-- › **Ethos** — *write clean code, test what matters, never ship something you'd hate debugging at 2 AM*
+<p>
+› <strong>Craft</strong> — distributed backends in <strong>Java 21 / Spring Boot</strong> and <strong>Go</strong> (Kafka, gRPC, PostgreSQL)<br/>
+› <strong>Journey</strong> — Software Engineering @ <strong>ITPU</strong> &amp; <strong>School 21</strong>; shipped FinTech BNPL workflows at <strong>Anorbank</strong> &amp; cloud MVPs at <strong>Launch Lab 21</strong><br/>
+› <strong>Teaching</strong> — mentoring on weekends at <strong>IT Step Academy</strong> (C#, Unity, Python) and curating <strong>School 21</strong> intensives<br/>
+› <strong>Off-duty</strong> — tinkering with indie games, low-level C11 &amp; late-night side projects<br/>
+› <strong>Ethos</strong> — <em>write clean code, test what matters, never ship something you'd hate debugging at 2 AM</em>
+</p>
 
 <br clear="both" />
 
@@ -47,10 +49,12 @@ Hey — I'm **Artyom** (`ArtemPak289`), a backend engineer from Tashkent with a 
 
 <img align="right" width="165" src="./assets/relic-emblem.svg" alt="Animated monochrome pixel art gothic flaming sword and codex" />
 
-- › **Building** — Java 21 / Spring Boot &amp; Go backend systems with Kafka, gRPC &amp; PostgreSQL
-- › **Sharpening** — system design, database concurrency &amp; clean testing habits
-- › **Playing** — *7 Days to Die* (`381+ hrs`), *Terraria* &amp; *Stardew Valley* on Steam as [**Iscariot**](https://steamcommunity.com/id/Brian10199385072/)
-- › **Listening** — late-night alt-rock &amp; dark moody tracks on [**Yandex Music**](https://music.yandex.ru/playlists/lk.9440d967-0d5b-4a9f-9435-0375cc600596)
+<p>
+› <strong>Building</strong> — Java 21 / Spring Boot &amp; Go backend systems with Kafka, gRPC &amp; PostgreSQL<br/>
+› <strong>Sharpening</strong> — system design, database concurrency &amp; clean testing habits<br/>
+› <strong>Playing</strong> — <em>7 Days to Die</em> (<code>381+ hrs</code>), <em>Terraria</em> &amp; <em>Stardew Valley</em> on Steam as <a href="https://steamcommunity.com/id/Brian10199385072/"><strong>Iscariot</strong></a><br/>
+› <strong>Listening</strong> — late-night alt-rock &amp; dark moody tracks on <a href="https://music.yandex.ru/playlists/lk.9440d967-0d5b-4a9f-9435-0375cc600596"><strong>Yandex Music</strong></a>
+</p>
 
 <br clear="both" />
 
@@ -150,9 +154,9 @@ Hey — I'm **Artyom** (`ArtemPak289`), a backend engineer from Tashkent with a 
   </a>
   <a href="https://github.com/ArtemPak289?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game,Shooter,Tower-Defense&hide=shaderlab,html,css,hlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game,Shooter,Tower-Defense&hide=shaderlab,html,css,hlsl&bg_color=ffffff&title_color=1f2328&text_color=57606a&border_color=d0d7de" />
-      <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game,Shooter,Tower-Defense&hide=shaderlab,html,css,hlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" alt="Most Used Languages" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game%2CShooter%2CTower-Defense&hide=shaderlab%2Chtml%2Ccss%2Chlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game%2CShooter%2CTower-Defense&hide=shaderlab%2Chtml%2Ccss%2Chlsl&bg_color=ffffff&title_color=1f2328&text_color=57606a&border_color=d0d7de" />
+      <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game%2CShooter%2CTower-Defense&hide=shaderlab%2Chtml%2Ccss%2Chlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" alt="Most Used Languages" />
     </picture>
   </a>
 </p>
