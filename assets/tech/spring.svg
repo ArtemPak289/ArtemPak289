@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Spring Boot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Spring Boot">
   <defs>
-    <linearGradient id="bg_spring" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#18202a"/>
-      <stop offset="100%" stop-color="#0f141c"/>
+    <linearGradient id="tbg_spring" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151a22"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
     </linearGradient>
-    <radialGradient id="gl_spring" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#6db33f" stop-opacity="0.23"/>
-      <stop offset="100%" stop-color="#6db33f" stop-opacity="0"/>
+    <radialGradient id="tgl_spring" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
     </radialGradient>
     <style>
-      @keyframes topShimmer_spring {
-        0%, 62%, 100% { opacity: 0.22; }
-        80% { opacity: 0.95; }
+      @keyframes tsh_spring {
+        0%, 62%, 100% { opacity: 0.18; }
+        80% { opacity: 0.92; }
       }
-      @keyframes glowWave_spring {
-        0%, 58%, 100% { opacity: 0.30; }
-        80% { opacity: 0.90; }
+      @keyframes tgw_spring {
+        0%, 58%, 100% { opacity: 0.35; }
+        80% { opacity: 1; }
       }
-      .sh_spring { animation: topShimmer_spring 5.6s ease-in-out 0.24s infinite; }
-      .gw_spring { animation: glowWave_spring 5.6s ease-in-out 0.24s infinite; }
+      .sh_spring { animation: tsh_spring 5.6s ease-in-out 0.24s infinite; }
+      .gw_spring { animation: tgw_spring 5.6s ease-in-out 0.24s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_spring)" stroke="#2d3542" stroke-width="1"/>
-  <rect class="gw_spring" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_spring)"/>
-  <line class="sh_spring" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#6db33f" stroke-width="1.25" stroke-linecap="round"/>
+  <!-- Chamfered obsidian inventory slot -->
+  <polygon points="6,1 90,1 95,6 95,86 90,91 6,91 1,86 1,6" fill="url(#tbg_spring)" stroke="#3c4553" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon class="gw_spring" points="7,4 89,4 92,7 92,85 89,88 7,88 4,85 4,7" fill="url(#tgl_spring)" stroke="#1e242e" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.75">
-    <rect x="7" y="7" width="2" height="2"/>
-    <rect x="87" y="7" width="2" height="2"/>
-    <rect x="7" y="83" width="2" height="2"/>
-    <rect x="87" y="83" width="2" height="2"/>
-  </g>
+  <!-- Moonlight top-edge glint -->
+  <line class="sh_spring" x1="18" y1="2" x2="78" y2="2" stroke="#e6edf3" stroke-width="1.2"/>
 
-  <svg x="31.0" y="16.0" width="34" height="34" viewBox="0 0 128 128">
-    <path d="M116.452 6.643a59.104 59.104 0 01-6.837 12.136A64.249 64.249 0 0064.205-.026C28.984-.026 0 28.982 0 64.242a64.316 64.316 0 0019.945 46.562l2.368 2.1a64.22 64.22 0 0041.358 15.122c33.487 0 61.637-26.24 64.021-59.683 1.751-16.371-3.051-37.077-11.24-61.7zM29.067 111.17a5.5 5.5 0 01-4.269 2.034c-3.018 0-5.487-2.484-5.487-5.502 0-3.017 2.485-5.501 5.487-5.501 1.25 0 2.485.433 3.452 1.234 2.351 1.9 2.718 5.384.817 7.735zm87.119-19.238c-15.843 21.122-49.68 14.003-71.376 15.02 0 0-3.852.234-7.721.867 0 0 1.45-.617 3.335-1.334 15.226-5.301 22.43-6.335 31.685-11.086 17.427-8.869 34.654-28.274 38.24-48.463-6.637 19.422-26.75 36.11-45.077 42.895-12.557 4.635-35.238 9.136-35.238 9.136l-.917-.484c-15.442-7.518-15.91-40.977 12.157-51.78 12.291-4.735 24.048-2.134 37.323-5.302 14.175-3.367 30.568-14.004 37.238-27.874 7.471 22.19 16.46 56.932.35 78.405z" fill="#77bc1f"/>
+  <g fill="#8b949e" shape-rendering="crispEdges" opacity="0.8"><rect x="6" y="6" width="4" height="1.5"/><rect x="6" y="6" width="1.5" height="4"/><rect x="86" y="6" width="4" height="1.5"/><rect x="88.5" y="6" width="1.5" height="4"/><rect x="6" y="84.5" width="4" height="1.5"/><rect x="6" y="82" width="1.5" height="4"/><rect x="86" y="84.5" width="4" height="1.5"/><rect x="88.5" y="82" width="1.5" height="4"/></g>
+
+  <!-- Monochrome hammered-silver vector emblem -->
+  <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 24 24" fill="#e6edf3">
+    <path d="m23.693 10.7058-4.73-8.1844c-.4094-.7106-1.4166-1.2942-2.2402-1.2942H7.2725c-.819 0-1.8308.5836-2.2402 1.2942L.307 10.7058c-.4095.7106-.4095 1.873 0 2.5837l4.7252 8.189c.4094.7107 1.4166 1.2943 2.2402 1.2943h9.455c.819 0 1.826-.5836 2.2402-1.2942l4.7252-8.189c.4095-.7107.4095-1.8732 0-2.5838zM10.9763 5.7547c0-.5365.4377-.9742.9742-.9742s.9742.4377.9742.9742v5.8217c0 .5366-.4377.9742-.9742.9742s-.9742-.4376-.9742-.9742zm.9742 12.4294c-3.6427 0-6.6077-2.965-6.6077-6.6077.0047-2.0896.993-4.0521 2.6685-5.304a.8657.8657 0 0 1 1.2142.1788.8657.8657 0 0 1-.1788 1.2143c-2.1602 1.6048-2.612 4.6592-1.0072 6.8194 1.6049 2.1603 4.6593 2.612 6.8195 1.0072 1.2378-.9177 1.9673-2.372 1.9673-3.9157a4.8972 4.8972 0 0 0-1.9861-3.925c-.386-.2824-.466-.8284-.1836-1.2143.2824-.386.8283-.466 1.2143-.1835 1.6895 1.2471 2.6826 3.2238 2.6873 5.3228 0 3.6474-2.965 6.6077-6.6077 6.6077z"/>
   </svg>
 
-  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Spring Boot</text>
+  <!-- Crisp tracked monospace label -->
+  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.9" font-weight="600" letter-spacing="0.3">Spring Boot</text>
 </svg>

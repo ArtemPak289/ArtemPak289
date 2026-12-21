@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Unity">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Unity">
   <defs>
-    <linearGradient id="bg_unity" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141920"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="tbg_unity" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11151b"/>
+      <stop offset="100%" stop-color="#0a0d11"/>
     </linearGradient>
-    <radialGradient id="gl_unity" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.12"/>
+    <radialGradient id="tgl_unity" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
     </radialGradient>
     <style>
-      @keyframes topShimmer_unity {
-        0%, 62%, 100% { opacity: 0.08; }
-        80% { opacity: 0.52; }
+      @keyframes tsh_unity {
+        0%, 62%, 100% { opacity: 0.07; }
+        80% { opacity: 0.45; }
       }
-      @keyframes glowWave_unity {
-        0%, 58%, 100% { opacity: 0.30; }
-        80% { opacity: 0.90; }
+      @keyframes tgw_unity {
+        0%, 58%, 100% { opacity: 0.35; }
+        80% { opacity: 1; }
       }
-      .sh_unity { animation: topShimmer_unity 5.6s ease-in-out 1.86s infinite; }
-      .gw_unity { animation: glowWave_unity 5.6s ease-in-out 1.86s infinite; }
+      .sh_unity { animation: tsh_unity 5.6s ease-in-out 2.76s infinite; }
+      .gw_unity { animation: tgw_unity 5.6s ease-in-out 2.76s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_unity)" stroke="#21262d" stroke-width="1"/>
-  <rect class="gw_unity" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_unity)"/>
-  <line class="sh_unity" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#e6edf3" stroke-width="1.25" stroke-linecap="round"/>
+  <!-- Chamfered obsidian inventory slot -->
+  <polygon points="6,1 90,1 95,6 95,86 90,91 6,91 1,86 1,6" fill="url(#tbg_unity)" stroke="#29303a" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon class="gw_unity" points="7,4 89,4 92,7 92,85 89,88 7,88 4,85 4,7" fill="url(#tgl_unity)" stroke="#171c24" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.45">
-    <rect x="7" y="7" width="2" height="2"/>
-    <rect x="87" y="7" width="2" height="2"/>
-    <rect x="7" y="83" width="2" height="2"/>
-    <rect x="87" y="83" width="2" height="2"/>
-  </g>
+  <!-- Moonlight top-edge glint -->
+  <line class="sh_unity" x1="18" y1="2" x2="78" y2="2" stroke="#e6edf3" stroke-width="1.2"/>
 
-  <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 24 24" fill="#e6edf3">
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.8"><rect x="6" y="6" width="4" height="1.5"/><rect x="6" y="6" width="1.5" height="4"/><rect x="86" y="6" width="4" height="1.5"/><rect x="88.5" y="6" width="1.5" height="4"/><rect x="6" y="84.5" width="4" height="1.5"/><rect x="6" y="82" width="1.5" height="4"/><rect x="86" y="84.5" width="4" height="1.5"/><rect x="88.5" y="82" width="1.5" height="4"/></g>
+
+  <!-- Monochrome hammered-silver vector emblem -->
+  <svg x="32.5" y="17.5" width="31" height="31" viewBox="0 0 24 24" fill="#a8b3be">
     <path d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/>
   </svg>
 
-  <text x="48" y="75" text-anchor="middle" fill="#9da7b3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Unity</text>
+  <!-- Crisp tracked monospace label -->
+  <text x="48" y="75" text-anchor="middle" fill="#9da7b3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.9" font-weight="600" letter-spacing="0.3">Unity</text>
 </svg>

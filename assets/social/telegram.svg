@@ -1,37 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 48" width="148" height="48" role="img" aria-label="TELEGRAM @Artem20077">
   <defs>
     <linearGradient id="sbg_telegram" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#171d26"/>
-      <stop offset="100%" stop-color="#0f141b"/>
+      <stop offset="0%" stop-color="#141921"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
     </linearGradient>
-    <radialGradient id="sgl_telegram" cx="22%" cy="50%" r="70%">
-      <stop offset="0%" stop-color="#26a5e4" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#26a5e4" stop-opacity="0"/>
-    </radialGradient>
     <style>
       @keyframes ssh_telegram {
-        0%, 60%, 100% { opacity: 0.18; }
-        80% { opacity: 0.90; }
+        0%, 60%, 100% { opacity: 0.16; }
+        80% { opacity: 0.88; }
       }
       .sh_telegram { animation: ssh_telegram 5.4s ease-in-out 0.0s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="146" height="46" rx="8" fill="url(#sbg_telegram)" stroke="#28303b" stroke-width="1"/>
-  <rect x="2" y="2" width="144" height="44" rx="7" fill="url(#sgl_telegram)"/>
-  <line class="sh_telegram" x1="14" y1="1.5" x2="134" y2="1.5" stroke="#26a5e4" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="5,1 143,1 147,5 147,43 143,47 5,47 1,43 1,5" fill="url(#sbg_telegram)" stroke="#38404d" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon points="5,3 143,3 145,5 145,43 143,45 5,45 3,43 3,5" fill="none" stroke="#1d222b" stroke-width="1" shape-rendering="crispEdges"/>
+  <line class="sh_telegram" x1="14" y1="2" x2="134" y2="2" stroke="#e6edf3" stroke-width="1.1"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
-    <rect x="5" y="5" width="2" height="2"/>
-    <rect x="141" y="5" width="2" height="2"/>
-    <rect x="5" y="41" width="2" height="2"/>
-    <rect x="141" y="41" width="2" height="2"/>
-  </g>
+  <g fill="#6e7681" shape-rendering="crispEdges" opacity="0.75"><rect x="5" y="5" width="4" height="1.5"/><rect x="5" y="5" width="1.5" height="4"/><rect x="139" y="5" width="4" height="1.5"/><rect x="141.5" y="5" width="1.5" height="4"/><rect x="5" y="41.5" width="4" height="1.5"/><rect x="5" y="39" width="1.5" height="4"/><rect x="139" y="41.5" width="4" height="1.5"/><rect x="141.5" y="39" width="1.5" height="4"/></g>
 
-  <svg x="13" y="13" width="22" height="22" viewBox="0 0 24 24">
-    <path fill="#26a5e4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+  <svg x="13" y="13" width="21" height="21" viewBox="0 0 24 24">
+    <path fill="#e6edf3" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
   </svg>
 
-  <text x="43" y="20" fill="#8b949e" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" letter-spacing="1.1">TELEGRAM</text>
-  <text x="43" y="35" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600">@Artem20077</text>
+  <text x="41" y="20" fill="#8b949e" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="8" font-weight="600" letter-spacing="1.0">TELEGRAM</text>
+  <text x="41" y="34.5" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.6" font-weight="600">@Artem20077</text>
 </svg>

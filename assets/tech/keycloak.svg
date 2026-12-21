@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Keycloak">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Keycloak">
   <defs>
-    <linearGradient id="bg_keycloak" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#18202a"/>
-      <stop offset="100%" stop-color="#0f141c"/>
+    <linearGradient id="tbg_keycloak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151a22"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
     </linearGradient>
-    <radialGradient id="gl_keycloak" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#4d9fdb" stop-opacity="0.23"/>
-      <stop offset="100%" stop-color="#4d9fdb" stop-opacity="0"/>
+    <radialGradient id="tgl_keycloak" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
     </radialGradient>
     <style>
-      @keyframes topShimmer_keycloak {
-        0%, 62%, 100% { opacity: 0.22; }
-        80% { opacity: 0.95; }
+      @keyframes tsh_keycloak {
+        0%, 62%, 100% { opacity: 0.18; }
+        80% { opacity: 0.92; }
       }
-      @keyframes glowWave_keycloak {
-        0%, 58%, 100% { opacity: 0.30; }
-        80% { opacity: 0.90; }
+      @keyframes tgw_keycloak {
+        0%, 58%, 100% { opacity: 0.35; }
+        80% { opacity: 1; }
       }
-      .sh_keycloak { animation: topShimmer_keycloak 5.6s ease-in-out 1.14s infinite; }
-      .gw_keycloak { animation: glowWave_keycloak 5.6s ease-in-out 1.14s infinite; }
+      .sh_keycloak { animation: tsh_keycloak 5.6s ease-in-out 1.16s infinite; }
+      .gw_keycloak { animation: tgw_keycloak 5.6s ease-in-out 1.16s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_keycloak)" stroke="#2d3542" stroke-width="1"/>
-  <rect class="gw_keycloak" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_keycloak)"/>
-  <line class="sh_keycloak" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#4d9fdb" stroke-width="1.25" stroke-linecap="round"/>
+  <!-- Chamfered obsidian inventory slot -->
+  <polygon points="6,1 90,1 95,6 95,86 90,91 6,91 1,86 1,6" fill="url(#tbg_keycloak)" stroke="#3c4553" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon class="gw_keycloak" points="7,4 89,4 92,7 92,85 89,88 7,88 4,85 4,7" fill="url(#tgl_keycloak)" stroke="#1e242e" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.75">
-    <rect x="7" y="7" width="2" height="2"/>
-    <rect x="87" y="7" width="2" height="2"/>
-    <rect x="7" y="83" width="2" height="2"/>
-    <rect x="87" y="83" width="2" height="2"/>
-  </g>
+  <!-- Moonlight top-edge glint -->
+  <line class="sh_keycloak" x1="18" y1="2" x2="78" y2="2" stroke="#e6edf3" stroke-width="1.2"/>
 
-  <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 24 24" fill="#4d9fdb">
+  <g fill="#8b949e" shape-rendering="crispEdges" opacity="0.8"><rect x="6" y="6" width="4" height="1.5"/><rect x="6" y="6" width="1.5" height="4"/><rect x="86" y="6" width="4" height="1.5"/><rect x="88.5" y="6" width="1.5" height="4"/><rect x="6" y="84.5" width="4" height="1.5"/><rect x="6" y="82" width="1.5" height="4"/><rect x="86" y="84.5" width="4" height="1.5"/><rect x="88.5" y="82" width="1.5" height="4"/></g>
+
+  <!-- Monochrome hammered-silver vector emblem -->
+  <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 24 24" fill="#e6edf3">
     <path d="m18.742 1.182-12.493.002C4.155 4.784 2.079 8.393 0 12.002c2.071 3.612 4.162 7.214 6.252 10.816l12.49-.004 3.089-5.404h2.158v-.002H24L23.996 6.59h-2.168zM8.327 4.792h2.081l1.04 1.8-3.12 5.413 3.117 5.403-1.035 1.81H8.327a2047.566 2047.566 0 0 0-4.168-7.204C5.547 9.606 6.937 7.2 8.327 4.792Zm6.241 0 2.086.003c1.393 2.405 2.78 4.813 4.166 7.222l-4.167 7.2h-2.08c-.382-.562-1.038-1.808-1.038-1.808l3.123-5.405-3.124-5.413z"/>
   </svg>
 
-  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Keycloak</text>
+  <!-- Crisp tracked monospace label -->
+  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.9" font-weight="600" letter-spacing="0.3">Keycloak</text>
 </svg>

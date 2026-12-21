@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Azure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Azure">
   <defs>
-    <linearGradient id="bg_azure" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141920"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="tbg_azure" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11151b"/>
+      <stop offset="100%" stop-color="#0a0d11"/>
     </linearGradient>
-    <radialGradient id="gl_azure" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#0089d6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0089d6" stop-opacity="0"/>
+    <radialGradient id="tgl_azure" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
     </radialGradient>
     <style>
-      @keyframes topShimmer_azure {
-        0%, 62%, 100% { opacity: 0.08; }
-        80% { opacity: 0.52; }
+      @keyframes tsh_azure {
+        0%, 62%, 100% { opacity: 0.07; }
+        80% { opacity: 0.45; }
       }
-      @keyframes glowWave_azure {
-        0%, 58%, 100% { opacity: 0.30; }
-        80% { opacity: 0.90; }
+      @keyframes tgw_azure {
+        0%, 58%, 100% { opacity: 0.35; }
+        80% { opacity: 1; }
       }
-      .sh_azure { animation: topShimmer_azure 5.6s ease-in-out 0.48s infinite; }
-      .gw_azure { animation: glowWave_azure 5.6s ease-in-out 0.48s infinite; }
+      .sh_azure { animation: tsh_azure 5.6s ease-in-out 1.36s infinite; }
+      .gw_azure { animation: tgw_azure 5.6s ease-in-out 1.36s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_azure)" stroke="#21262d" stroke-width="1"/>
-  <rect class="gw_azure" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_azure)"/>
-  <line class="sh_azure" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#0089d6" stroke-width="1.25" stroke-linecap="round"/>
+  <!-- Chamfered obsidian inventory slot -->
+  <polygon points="6,1 90,1 95,6 95,86 90,91 6,91 1,86 1,6" fill="url(#tbg_azure)" stroke="#29303a" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon class="gw_azure" points="7,4 89,4 92,7 92,85 89,88 7,88 4,85 4,7" fill="url(#tgl_azure)" stroke="#171c24" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.45">
-    <rect x="7" y="7" width="2" height="2"/>
-    <rect x="87" y="7" width="2" height="2"/>
-    <rect x="7" y="83" width="2" height="2"/>
-    <rect x="87" y="83" width="2" height="2"/>
-  </g>
+  <!-- Moonlight top-edge glint -->
+  <line class="sh_azure" x1="18" y1="2" x2="78" y2="2" stroke="#e6edf3" stroke-width="1.2"/>
 
-  <svg x="31.0" y="16.0" width="34" height="34" viewBox="0 0 128 128">
-    <defs><linearGradient id="ic_azure_azure-original-a" x1="60.919" y1="9.602" x2="18.667" y2="134.423" gradientUnits="userSpaceOnUse"><stop stop-color="#114A8B"/><stop offset="1" stop-color="#0669BC"/></linearGradient><linearGradient id="ic_azure_azure-original-b" x1="74.117" y1="67.772" x2="64.344" y2="71.076" gradientUnits="userSpaceOnUse"><stop stop-opacity=".3"/><stop offset=".071" stop-opacity=".2"/><stop offset=".321" stop-opacity=".1"/><stop offset=".623" stop-opacity=".05"/><stop offset="1" stop-opacity="0"/></linearGradient><linearGradient id="ic_azure_azure-original-c" x1="68.742" y1="5.961" x2="115.122" y2="129.525" gradientUnits="userSpaceOnUse"><stop stop-color="#3CCBF4"/><stop offset="1" stop-color="#2892DF"/></linearGradient></defs><path d="M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z" fill="url(#ic_azure_azure-original-a)" transform="translate(.587 4.468) scale(.91904)"/><path d="M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z" fill="#0078d4"/><path d="M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z" fill="url(#ic_azure_azure-original-b)" transform="translate(.587 4.468) scale(.91904)"/><path d="M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z" fill="url(#ic_azure_azure-original-c)" transform="translate(.587 4.468) scale(.91904)"/>
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.8"><rect x="6" y="6" width="4" height="1.5"/><rect x="6" y="6" width="1.5" height="4"/><rect x="86" y="6" width="4" height="1.5"/><rect x="88.5" y="6" width="1.5" height="4"/><rect x="6" y="84.5" width="4" height="1.5"/><rect x="6" y="82" width="1.5" height="4"/><rect x="86" y="84.5" width="4" height="1.5"/><rect x="88.5" y="82" width="1.5" height="4"/></g>
+
+  <!-- Monochrome hammered-silver vector emblem -->
+  <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 128 128" fill="#a8b3be">
+    <path d="M43.983 4.653a5.911 5.911 0 015.6 4.022l35.91 106.396a5.911 5.911 0 01-5.603 7.802h41.38a5.917 5.917 0 004.8-2.465 5.909 5.909 0 00.798-5.34L90.961 8.672a5.91 5.91 0 00-5.602-4.022zm-1.336.478a5.92 5.92 0 00-5.61 4.029L1.132 115.55a5.91 5.91 0 005.6 7.8h28.893c1.239 0 2.446-.41 3.452-1.113a5.923 5.923 0 002.157-2.916l7.019-20.71-13.411-12.857c-.246-.273-1.353-2.274-.369-4.002 1.108-1.659 2.955-1.659 2.955-1.659h17.285l9.074-26.145L48.274 8.321c-.042-.205-.914-1.365-2.281-2.28-1.37-.915-3.345-.909-3.345-.909zm-4.88 75.74a2.724 2.724 0 00-1.86 4.718l37.83 35.31c1.101 1.03 2.502 1.631 4.007 1.631 0 0 1.282.068 2.055-.033 1.817-.273 3.525-1.768 4.09-2.39 1.457-1.939.794-4.95.794-4.95l-11.45-34.28z" fill="#a8b3be"/>
   </svg>
 
-  <text x="48" y="75" text-anchor="middle" fill="#9da7b3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Azure</text>
+  <!-- Crisp tracked monospace label -->
+  <text x="48" y="75" text-anchor="middle" fill="#9da7b3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.9" font-weight="600" letter-spacing="0.3">Azure</text>
 </svg>

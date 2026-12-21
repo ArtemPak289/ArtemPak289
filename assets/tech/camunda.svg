@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Camunda">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Camunda">
   <defs>
-    <linearGradient id="bg_camunda" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#18202a"/>
-      <stop offset="100%" stop-color="#0f141c"/>
+    <linearGradient id="tbg_camunda" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151a22"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
     </linearGradient>
-    <radialGradient id="gl_camunda" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#fc5d0d" stop-opacity="0.23"/>
-      <stop offset="100%" stop-color="#fc5d0d" stop-opacity="0"/>
+    <radialGradient id="tgl_camunda" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
     </radialGradient>
     <style>
-      @keyframes topShimmer_camunda {
-        0%, 62%, 100% { opacity: 0.22; }
-        80% { opacity: 0.95; }
+      @keyframes tsh_camunda {
+        0%, 62%, 100% { opacity: 0.18; }
+        80% { opacity: 0.92; }
       }
-      @keyframes glowWave_camunda {
-        0%, 58%, 100% { opacity: 0.30; }
-        80% { opacity: 0.90; }
+      @keyframes tgw_camunda {
+        0%, 58%, 100% { opacity: 0.35; }
+        80% { opacity: 1; }
       }
-      .sh_camunda { animation: topShimmer_camunda 5.6s ease-in-out 0.42s infinite; }
-      .gw_camunda { animation: glowWave_camunda 5.6s ease-in-out 0.42s infinite; }
+      .sh_camunda { animation: tsh_camunda 5.6s ease-in-out 0.68s infinite; }
+      .gw_camunda { animation: tgw_camunda 5.6s ease-in-out 0.68s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_camunda)" stroke="#2d3542" stroke-width="1"/>
-  <rect class="gw_camunda" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_camunda)"/>
-  <line class="sh_camunda" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#fc5d0d" stroke-width="1.25" stroke-linecap="round"/>
+  <!-- Chamfered obsidian inventory slot -->
+  <polygon points="6,1 90,1 95,6 95,86 90,91 6,91 1,86 1,6" fill="url(#tbg_camunda)" stroke="#3c4553" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon class="gw_camunda" points="7,4 89,4 92,7 92,85 89,88 7,88 4,85 4,7" fill="url(#tgl_camunda)" stroke="#1e242e" stroke-width="1" shape-rendering="crispEdges"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.75">
-    <rect x="7" y="7" width="2" height="2"/>
-    <rect x="87" y="7" width="2" height="2"/>
-    <rect x="7" y="83" width="2" height="2"/>
-    <rect x="87" y="83" width="2" height="2"/>
-  </g>
+  <!-- Moonlight top-edge glint -->
+  <line class="sh_camunda" x1="18" y1="2" x2="78" y2="2" stroke="#e6edf3" stroke-width="1.2"/>
 
-  <svg x="32.5" y="17.5" width="31" height="31" viewBox="0 0 24 24" fill="#fc5d0d">
+  <g fill="#8b949e" shape-rendering="crispEdges" opacity="0.8"><rect x="6" y="6" width="4" height="1.5"/><rect x="6" y="6" width="1.5" height="4"/><rect x="86" y="6" width="4" height="1.5"/><rect x="88.5" y="6" width="1.5" height="4"/><rect x="6" y="84.5" width="4" height="1.5"/><rect x="6" y="82" width="1.5" height="4"/><rect x="86" y="84.5" width="4" height="1.5"/><rect x="88.5" y="82" width="1.5" height="4"/></g>
+
+  <!-- Monochrome hammered-silver vector emblem -->
+  <svg x="32.5" y="17.5" width="31" height="31" viewBox="0 0 24 24" fill="#e6edf3">
     <path d="M3.327 0A3.327 3.327 0 0 0 0 3.326v17.348A3.327 3.327 0 0 0 3.327 24h17.347A3.326 3.326 0 0 0 24 20.674V3.326A3.326 3.326 0 0 0 20.674 0H3.327Zm8.687 3.307c1.875 0 2.84 1.105 2.84 3.049v1.175H13.05V6.23c0-.867-.392-1.203-.994-1.203-.615-.014-.993.322-.993 1.189v6.56c0 .867.392 1.175.993 1.175.616 0 .994-.308.994-1.175v-1.734h1.804v1.608c-.014 1.945-.979 3.049-2.854 3.049-1.874 0-2.839-1.119-2.839-3.035V6.356c.014-1.944.979-3.049 2.853-3.049ZM9.161 17.476h5.693v3.217H9.161v-3.217Z"/>
   </svg>
 
-  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Camunda</text>
+  <!-- Crisp tracked monospace label -->
+  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.9" font-weight="600" letter-spacing="0.3">Camunda</text>
 </svg>

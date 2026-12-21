@@ -1,37 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 48" width="198" height="48" role="img" aria-label="EMAIL artempak85@icloud.com">
   <defs>
     <linearGradient id="sbg_email" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#171d26"/>
-      <stop offset="100%" stop-color="#0f141b"/>
+      <stop offset="0%" stop-color="#141921"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
     </linearGradient>
-    <radialGradient id="sgl_email" cx="22%" cy="50%" r="70%">
-      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0"/>
-    </radialGradient>
     <style>
       @keyframes ssh_email {
-        0%, 60%, 100% { opacity: 0.18; }
-        80% { opacity: 0.90; }
+        0%, 60%, 100% { opacity: 0.16; }
+        80% { opacity: 0.88; }
       }
       .sh_email { animation: ssh_email 5.4s ease-in-out 0.9s infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="196" height="46" rx="8" fill="url(#sbg_email)" stroke="#28303b" stroke-width="1"/>
-  <rect x="2" y="2" width="194" height="44" rx="7" fill="url(#sgl_email)"/>
-  <line class="sh_email" x1="14" y1="1.5" x2="184" y2="1.5" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="5,1 193,1 197,5 197,43 193,47 5,47 1,43 1,5" fill="url(#sbg_email)" stroke="#38404d" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <polygon points="5,3 193,3 195,5 195,43 193,45 5,45 3,43 3,5" fill="none" stroke="#1d222b" stroke-width="1" shape-rendering="crispEdges"/>
+  <line class="sh_email" x1="14" y1="2" x2="184" y2="2" stroke="#e6edf3" stroke-width="1.1"/>
 
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
-    <rect x="5" y="5" width="2" height="2"/>
-    <rect x="191" y="5" width="2" height="2"/>
-    <rect x="5" y="41" width="2" height="2"/>
-    <rect x="191" y="41" width="2" height="2"/>
-  </g>
+  <g fill="#6e7681" shape-rendering="crispEdges" opacity="0.75"><rect x="5" y="5" width="4" height="1.5"/><rect x="5" y="5" width="1.5" height="4"/><rect x="189" y="5" width="4" height="1.5"/><rect x="191.5" y="5" width="1.5" height="4"/><rect x="5" y="41.5" width="4" height="1.5"/><rect x="5" y="39" width="1.5" height="4"/><rect x="189" y="41.5" width="4" height="1.5"/><rect x="191.5" y="39" width="1.5" height="4"/></g>
 
-  <svg x="13" y="13" width="22" height="22" viewBox="0 0 24 24">
+  <svg x="13" y="13" width="21" height="21" viewBox="0 0 24 24">
     <path fill="none" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path fill="none" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m22 6-10 7L2 6"/>
   </svg>
 
-  <text x="43" y="20" fill="#8b949e" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" letter-spacing="1.1">EMAIL</text>
-  <text x="43" y="35" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600">artempak85@icloud.com</text>
+  <text x="41" y="20" fill="#8b949e" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="8" font-weight="600" letter-spacing="1.0">EMAIL</text>
+  <text x="41" y="34.5" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.6" font-weight="600">artempak85@icloud.com</text>
 </svg>

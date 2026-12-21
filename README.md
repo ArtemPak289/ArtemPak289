@@ -154,9 +154,9 @@ Hey — I'm **Artyom** (`ArtemPak289`), a backend engineer from Tashkent with a 
   </a>
   <a href="https://github.com/ArtemPak289?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game%2CShooter%2CTower-Defense&hide=shaderlab%2Chtml%2Ccss%2Chlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game%2CShooter%2CTower-Defense&hide=shaderlab%2Chtml%2Ccss%2Chlsl&bg_color=ffffff&title_color=1f2328&text_color=57606a&border_color=d0d7de" />
-      <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game%2CShooter%2CTower-Defense&hide=shaderlab%2Chtml%2Ccss%2Chlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" alt="Most Used Languages" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+      <img height="168" src="./assets/langs-dark.svg" alt="Most Used Languages" />
     </picture>
   </a>
 </p>
