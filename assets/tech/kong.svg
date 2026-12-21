@@ -1,47 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Kong">
   <defs>
     <linearGradient id="bg_kong" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#171d26"/>
-      <stop offset="100%" stop-color="#0f141b"/>
+      <stop offset="0%" stop-color="#18202a"/>
+      <stop offset="100%" stop-color="#0f141c"/>
     </linearGradient>
     <radialGradient id="gl_kong" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#00a9ff" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#00a9ff" stop-opacity="0.23"/>
       <stop offset="100%" stop-color="#00a9ff" stop-opacity="0"/>
     </radialGradient>
     <style>
       @keyframes topShimmer_kong {
-        0%, 62%, 100% { opacity: 0.16; }
-        80% { opacity: 0.90; }
+        0%, 62%, 100% { opacity: 0.22; }
+        80% { opacity: 0.95; }
       }
       @keyframes glowWave_kong {
-        0%, 58%, 100% { opacity: 0.25; }
-        80% { opacity: 0.85; }
+        0%, 58%, 100% { opacity: 0.30; }
+        80% { opacity: 0.90; }
       }
-      .sh_kong { animation: topShimmer_kong 5.6s ease-in-out 1.58s infinite; }
-      .gw_kong { animation: glowWave_kong 5.6s ease-in-out 1.58s infinite; }
+      .sh_kong { animation: topShimmer_kong 5.6s ease-in-out 0.9s infinite; }
+      .gw_kong { animation: glowWave_kong 5.6s ease-in-out 0.9s infinite; }
     </style>
   </defs>
 
-  <!-- Sleek obsidian card with subtle pixel corner ticks -->
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_kong)" stroke="#252c36" stroke-width="1"/>
+  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_kong)" stroke="#2d3542" stroke-width="1"/>
   <rect class="gw_kong" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_kong)"/>
+  <line class="sh_kong" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#00a9ff" stroke-width="1.25" stroke-linecap="round"/>
 
-  <!-- Subtle animated top-edge glint -->
-  <line class="sh_kong" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#00a9ff" stroke-width="1.2" stroke-linecap="round"/>
-
-  <!-- Crisp 2px pixel corner notches -->
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.75">
     <rect x="7" y="7" width="2" height="2"/>
     <rect x="87" y="7" width="2" height="2"/>
     <rect x="7" y="83" width="2" height="2"/>
     <rect x="87" y="83" width="2" height="2"/>
   </g>
 
-  <!-- Official vector icon -->
   <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 24 24" fill="#00a9ff">
     <path d="M7.88 18.96h4.405l2.286 2.876-.393.979h-5.69l.139-.979-1.341-2.117.594-.759Zm3.152-12.632 2.36-.004L24 18.97l-.824 3.845h-4.547l.283-1.083L9 9.912l2.032-3.584Zm4.17-5.144 4.932 3.876-.632.651.855 1.191v1.273l-2.458 2.004-4.135-4.884h-2.407l.969-1.777 2.876-2.334ZM4.852 13.597l3.44-2.989 4.565 5.494-1.296 2.012h-4.21l-2.912 3.822-.665.879H0v-4.689l3.517-4.529h1.335Z"/>
   </svg>
 
-  <!-- Crisp centered label -->
-  <text x="48" y="75" text-anchor="middle" fill="#d0d7de" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Kong</text>
+  <text x="48" y="75" text-anchor="middle" fill="#e6edf3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Kong</text>
 </svg>

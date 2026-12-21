@@ -1,47 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Azure">
   <defs>
     <linearGradient id="bg_azure" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#171d26"/>
-      <stop offset="100%" stop-color="#0f141b"/>
+      <stop offset="0%" stop-color="#141920"/>
+      <stop offset="100%" stop-color="#0d1117"/>
     </linearGradient>
     <radialGradient id="gl_azure" cx="50%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#0089d6" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#0089d6" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#0089d6" stop-opacity="0"/>
     </radialGradient>
     <style>
       @keyframes topShimmer_azure {
-        0%, 62%, 100% { opacity: 0.16; }
-        80% { opacity: 0.90; }
+        0%, 62%, 100% { opacity: 0.08; }
+        80% { opacity: 0.52; }
       }
       @keyframes glowWave_azure {
-        0%, 58%, 100% { opacity: 0.25; }
-        80% { opacity: 0.85; }
+        0%, 58%, 100% { opacity: 0.30; }
+        80% { opacity: 0.90; }
       }
-      .sh_azure { animation: topShimmer_azure 5.6s ease-in-out 0.82s infinite; }
-      .gw_azure { animation: glowWave_azure 5.6s ease-in-out 0.82s infinite; }
+      .sh_azure { animation: topShimmer_azure 5.6s ease-in-out 0.48s infinite; }
+      .gw_azure { animation: glowWave_azure 5.6s ease-in-out 0.48s infinite; }
     </style>
   </defs>
 
-  <!-- Sleek obsidian card with subtle pixel corner ticks -->
-  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_azure)" stroke="#252c36" stroke-width="1"/>
+  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_azure)" stroke="#21262d" stroke-width="1"/>
   <rect class="gw_azure" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_azure)"/>
+  <line class="sh_azure" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#0089d6" stroke-width="1.25" stroke-linecap="round"/>
 
-  <!-- Subtle animated top-edge glint -->
-  <line class="sh_azure" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#0089d6" stroke-width="1.2" stroke-linecap="round"/>
-
-  <!-- Crisp 2px pixel corner notches -->
-  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.45">
     <rect x="7" y="7" width="2" height="2"/>
     <rect x="87" y="7" width="2" height="2"/>
     <rect x="7" y="83" width="2" height="2"/>
     <rect x="87" y="83" width="2" height="2"/>
   </g>
 
-  <!-- Official vector icon -->
   <svg x="31.0" y="16.0" width="34" height="34" viewBox="0 0 128 128">
     <defs><linearGradient id="ic_azure_azure-original-a" x1="60.919" y1="9.602" x2="18.667" y2="134.423" gradientUnits="userSpaceOnUse"><stop stop-color="#114A8B"/><stop offset="1" stop-color="#0669BC"/></linearGradient><linearGradient id="ic_azure_azure-original-b" x1="74.117" y1="67.772" x2="64.344" y2="71.076" gradientUnits="userSpaceOnUse"><stop stop-opacity=".3"/><stop offset=".071" stop-opacity=".2"/><stop offset=".321" stop-opacity=".1"/><stop offset=".623" stop-opacity=".05"/><stop offset="1" stop-opacity="0"/></linearGradient><linearGradient id="ic_azure_azure-original-c" x1="68.742" y1="5.961" x2="115.122" y2="129.525" gradientUnits="userSpaceOnUse"><stop stop-color="#3CCBF4"/><stop offset="1" stop-color="#2892DF"/></linearGradient></defs><path d="M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z" fill="url(#ic_azure_azure-original-a)" transform="translate(.587 4.468) scale(.91904)"/><path d="M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z" fill="#0078d4"/><path d="M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z" fill="url(#ic_azure_azure-original-b)" transform="translate(.587 4.468) scale(.91904)"/><path d="M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z" fill="url(#ic_azure_azure-original-c)" transform="translate(.587 4.468) scale(.91904)"/>
   </svg>
 
-  <!-- Crisp centered label -->
-  <text x="48" y="75" text-anchor="middle" fill="#d0d7de" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Azure</text>
+  <text x="48" y="75" text-anchor="middle" fill="#9da7b3" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Azure</text>
 </svg>

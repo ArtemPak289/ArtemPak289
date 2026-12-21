@@ -1,0 +1,39 @@
+name: Generate Monochrome Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/snake-*.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate monochrome snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#e6edf3&color_dots=#161b22,#30363d,#6e7681,#b1bac4,#e6edf3
+            assets/snake-light.svg?palette=github-light&color_snake=#1f2328&color_dots=#ebedf0,#c9d1d9,#8b949e,#484f58,#1f2328
+
+      - name: Commit updated snake SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake-dark.svg assets/snake-light.svg
+          git diff --cached --quiet || (git commit -m "chore: update monochrome contribution snake [skip ci]" && git push)

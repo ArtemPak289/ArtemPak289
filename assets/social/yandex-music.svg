@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 48" width="150" height="48" role="img" aria-label="YANDEX MUSIC My Favorites">
+  <defs>
+    <linearGradient id="sbg_yandex-music" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171d26"/>
+      <stop offset="100%" stop-color="#0f141b"/>
+    </linearGradient>
+    <radialGradient id="sgl_yandex-music" cx="22%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#ffcc00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffcc00" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes ssh_yandex-music {
+        0%, 60%, 100% { opacity: 0.18; }
+        80% { opacity: 0.90; }
+      }
+      .sh_yandex-music { animation: ssh_yandex-music 5.4s ease-in-out 1.8s infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="148" height="46" rx="8" fill="url(#sbg_yandex-music)" stroke="#28303b" stroke-width="1"/>
+  <rect x="2" y="2" width="146" height="44" rx="7" fill="url(#sgl_yandex-music)"/>
+  <line class="sh_yandex-music" x1="14" y1="1.5" x2="136" y2="1.5" stroke="#ffcc00" stroke-width="1.2" stroke-linecap="round"/>
+
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
+    <rect x="5" y="5" width="2" height="2"/>
+    <rect x="143" y="5" width="2" height="2"/>
+    <rect x="5" y="41" width="2" height="2"/>
+    <rect x="143" y="41" width="2" height="2"/>
+  </g>
+
+  <svg x="13" y="13" width="22" height="22" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="11" fill="#ffcc00"/><path fill="#14181f" d="M12.75 6.2v6.62a2.9 2.9 0 1 0 1.6 2.59V9.1l3.05-.65v-2.2l-4.65.95z"/><path fill="#14181f" d="M7.2 13.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z" opacity="0.45"/>
+  </svg>
+
+  <text x="43" y="20" fill="#8b949e" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" letter-spacing="1.1">YANDEX MUSIC</text>
+  <text x="43" y="35" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600">My Favorites</text>
+</svg>
