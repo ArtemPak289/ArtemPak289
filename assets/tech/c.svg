@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="C">
+  <defs>
+    <linearGradient id="bg_c" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171d26"/>
+      <stop offset="100%" stop-color="#0f141b"/>
+    </linearGradient>
+    <radialGradient id="gl_c" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#a8b9cc" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a8b9cc" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes topShimmer_c {
+        0%, 62%, 100% { opacity: 0.16; }
+        80% { opacity: 0.90; }
+      }
+      @keyframes glowWave_c {
+        0%, 58%, 100% { opacity: 0.25; }
+        80% { opacity: 0.85; }
+      }
+      .sh_c { animation: topShimmer_c 5.6s ease-in-out 1.42s infinite; }
+      .gw_c { animation: glowWave_c 5.6s ease-in-out 1.42s infinite; }
+    </style>
+  </defs>
+
+  <!-- Sleek obsidian card with subtle pixel corner ticks -->
+  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_c)" stroke="#252c36" stroke-width="1"/>
+  <rect class="gw_c" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_c)"/>
+
+  <!-- Subtle animated top-edge glint -->
+  <line class="sh_c" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#a8b9cc" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Crisp 2px pixel corner notches -->
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
+    <rect x="7" y="7" width="2" height="2"/>
+    <rect x="87" y="7" width="2" height="2"/>
+    <rect x="7" y="83" width="2" height="2"/>
+    <rect x="87" y="83" width="2" height="2"/>
+  </g>
+
+  <!-- Official vector icon -->
+  <svg x="32.5" y="17.5" width="31" height="31" viewBox="0 0 24 24" fill="#a8b9cc">
+    <path d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z"/>
+  </svg>
+
+  <!-- Crisp centered label -->
+  <text x="48" y="75" text-anchor="middle" fill="#d0d7de" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">C</text>
+</svg>

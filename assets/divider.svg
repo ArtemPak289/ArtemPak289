@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 24" width="860" height="24" role="presentation">
+  <defs>
+    <linearGradient id="divLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b949e" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#8b949e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c9d1d9" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="divRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9d1d9" stop-opacity="0.85"/>
+      <stop offset="30%" stop-color="#8b949e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b949e" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .star { fill: #24292f; animation: starBeat 3.6s ease-in-out infinite; transform-origin: 430px 12px; }
+      .dia { fill: #57606a; animation: diaTwinkle 3.6s ease-in-out infinite; }
+      .dia2 { animation-delay: 1.8s; }
+      @media (prefers-color-scheme: dark) {
+        .star { fill: #e6edf3; }
+        .dia { fill: #8b949e; }
+      }
+      @keyframes starBeat {
+        0%, 100% { opacity: 0.72; transform: scale(0.92); }
+        50% { opacity: 1; transform: scale(1.1); }
+      }
+      @keyframes diaTwinkle {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.95; }
+      }
+    </style>
+  </defs>
+  <rect x="20" y="11" width="380" height="2" fill="url(#divLeft)"/>
+  <rect x="460" y="11" width="380" height="2" fill="url(#divRight)"/>
+  <g shape-rendering="crispEdges">
+    <rect class="dia" x="408" y="10" width="4" height="4"/>
+    <rect class="dia dia2" x="448" y="10" width="4" height="4"/>
+    <g class="star">
+      <rect x="429" y="3" width="2" height="18"/>
+      <rect x="421" y="11" width="18" height="2"/>
+      <rect x="427" y="9" width="6" height="6"/>
+    </g>
+  </g>
+</svg>

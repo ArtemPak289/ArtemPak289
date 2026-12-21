@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Keycloak">
+  <defs>
+    <linearGradient id="bg_keycloak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171d26"/>
+      <stop offset="100%" stop-color="#0f141b"/>
+    </linearGradient>
+    <radialGradient id="gl_keycloak" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#4d9fdb" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#4d9fdb" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes topShimmer_keycloak {
+        0%, 62%, 100% { opacity: 0.16; }
+        80% { opacity: 0.90; }
+      }
+      @keyframes glowWave_keycloak {
+        0%, 58%, 100% { opacity: 0.25; }
+        80% { opacity: 0.85; }
+      }
+      .sh_keycloak { animation: topShimmer_keycloak 5.6s ease-in-out 1.8s infinite; }
+      .gw_keycloak { animation: glowWave_keycloak 5.6s ease-in-out 1.8s infinite; }
+    </style>
+  </defs>
+
+  <!-- Sleek obsidian card with subtle pixel corner ticks -->
+  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_keycloak)" stroke="#252c36" stroke-width="1"/>
+  <rect class="gw_keycloak" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_keycloak)"/>
+
+  <!-- Subtle animated top-edge glint -->
+  <line class="sh_keycloak" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#4d9fdb" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Crisp 2px pixel corner notches -->
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
+    <rect x="7" y="7" width="2" height="2"/>
+    <rect x="87" y="7" width="2" height="2"/>
+    <rect x="7" y="83" width="2" height="2"/>
+    <rect x="87" y="83" width="2" height="2"/>
+  </g>
+
+  <!-- Official vector icon -->
+  <svg x="32.0" y="17.0" width="32" height="32" viewBox="0 0 24 24" fill="#4d9fdb">
+    <path d="m18.742 1.182-12.493.002C4.155 4.784 2.079 8.393 0 12.002c2.071 3.612 4.162 7.214 6.252 10.816l12.49-.004 3.089-5.404h2.158v-.002H24L23.996 6.59h-2.168zM8.327 4.792h2.081l1.04 1.8-3.12 5.413 3.117 5.403-1.035 1.81H8.327a2047.566 2047.566 0 0 0-4.168-7.204C5.547 9.606 6.937 7.2 8.327 4.792Zm6.241 0 2.086.003c1.393 2.405 2.78 4.813 4.166 7.222l-4.167 7.2h-2.08c-.382-.562-1.038-1.808-1.038-1.808l3.123-5.405-3.124-5.413z"/>
+  </svg>
+
+  <!-- Crisp centered label -->
+  <text x="48" y="75" text-anchor="middle" fill="#d0d7de" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Keycloak</text>
+</svg>

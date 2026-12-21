@@ -1,9 +1,9 @@
-<!-- Hero Banner -->
+<!-- Animated Hero Banner -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
-    <img src="./assets/banner-dark.png" width="100%" alt="Monochrome pixel art Biblical Seraphim &amp; Gothic cathedral — FIAT LUX // 289" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner-dark.svg" width="100%" alt="Monochrome pixel art Biblical Seraphim &amp; Gothic cathedral — FIAT LUX // 289" />
   </picture>
 </p>
 
@@ -18,39 +18,41 @@
 </p>
 
 <p align="center">
-  <sub>Writing resilient backends in Java &amp; Go, tinkering with games and low-level C, and trying to leave every codebase cleaner than I found it.</sub>
+  <sub>Writing resilient backends in Java &amp; Go, tinkering with games and C11, leaving code cleaner than I found it.</sub>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">✦ About Me</h3>
 
-<img align="right" width="245" src="./assets/about-angel.png" alt="Monochrome pixel art armored archangel with greatsword" />
+<img align="right" width="235" src="./assets/about-angel.png" alt="Monochrome pixel art armored archangel with greatsword" />
 
-I'm **Artyom Pak** (`ArtemPak289`) — a Software Engineering student at **IT Park University** and **School 21 (Tashkent)** peer-to-peer engineer who lives in **Java 21 / Spring Boot** and **Go**.
+Hey — I'm **Artyom** (`ArtemPak289`), a backend engineer from Tashkent with a soft spot for dark fantasy, pixel art, and systems built to endure.
 
-I already got to cut my teeth in production FinTech — shipping BNPL contract workflows and **Camunda BPMN** pipelines at **Anorbank** (and surviving a **Java 17 → 21** migration with unit coverage bumped from `65%` to `80%`), and building a Go/MongoDB freelance marketplace MVP deployed to **Azure** at **Launch Lab 21**. Outside my own code, I teach **C#, Unity, and Python** on weekends at **IT Step Academy** and curated `~75` students per wave across four **School 21** intensives.
+- › **Craft** — building distributed backends in **Java 21 / Spring Boot** and **Go** (Kafka, gRPC, PostgreSQL)
+- › **Journey** — Software Engineering @ **ITPU** &amp; **School 21**; shipped FinTech BNPL workflows at **Anorbank** &amp; cloud MVPs at **Launch Lab 21**
+- › **Teaching** — mentoring on weekends at **IT Step Academy** (C#, Unity, Python) and curating **School 21** intensives
+- › **Off-duty** — on Steam as [**Iscariot**](https://steamcommunity.com/id/Brian10199385072/) (*7 Days to Die*, *Terraria*, *Stardew Valley*) &amp; tinkering with indie games and C11
+- › **Soundtrack** — coding late into the night to [**alt-rock &amp; moody tracks**](https://music.yandex.ru/playlists/lk.9440d967-0d5b-4a9f-9435-0375cc600596)
 
-When IntelliJ and Docker finally close, you'll probably find me on Steam as [**Iscariot**](https://steamcommunity.com/id/Brian10199385072/) — surviving zombie hordes in *7 Days to Die* (`381+ hrs`), hunting bosses in *Terraria*, or slowing down in *Stardew Valley*, usually with [**late-night alt-rock &amp; moody tracks**](https://music.yandex.ru/playlists/lk.9440d967-0d5b-4a9f-9435-0375cc600596) playing in the background. I've got a soft spot for dark fantasy, gothic pixel art, and anything forged with real patience — whether it's an event-driven microservice or a hand-rolled C11 library.
-
-*Simple rule: build systems meant to endure, test what actually matters, and never ship code I'd hate debugging at 2 AM.*
+*Write clean code. Test what matters. Never ship something you'd hate debugging at 2 AM.*
 
 <br clear="both" />
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">✦ Things I've Built</h3>
 
 <img align="right" width="190" src="./assets/relic-emblem.png" alt="Monochrome pixel art gothic sword and ancient codex" />
 
 - <a href="https://github.com/ArtemPak289/powerbank-sharing-mvp"><img src="https://img.shields.io/badge/powerbank--sharing--mvp-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="powerbank-sharing-mvp" /></a><br/>
-  4-microservice rental platform with Kafka **Saga** orchestration, **Kong** REST→gRPC transcoding, **Keycloak** OAuth2, Spring Boot 3.3, and PostgreSQL / Liquibase. Built to experience distributed systems for real.
+  4-microservice rental platform with Kafka **Saga** orchestration, **Kong** REST→gRPC transcoding, **Keycloak** OAuth2, Spring Boot 3.3, and PostgreSQL / Liquibase.
 
 - <a href="https://github.com/ArtemPak289/Currency-exchange-rate-service"><img src="https://img.shields.io/badge/Currency--exchange--rate--service-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="Currency-exchange-rate-service" /></a><br/>
   Non-blocking async **FX rate engine** in Go with worker pools, `Idempotency-Key` safety, TTL caching, PostgreSQL, and Swagger.
 
 - <a href="https://github.com/ArtemPak289/Java-Bootcamp"><img src="https://img.shields.io/badge/Java--Bootcamp-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="Java-Bootcamp" /></a><br/>
-  My Java 21 &amp; Spring Boot Gradle monorepo: stateless **JWT** rotation, Data JPA multiplayer backend, Core Java, and **JUnit 5** suites.
+  Java 21 &amp; Spring Boot Gradle monorepo: stateless **JWT** rotation, Data JPA multiplayer backend, Core Java, and **JUnit 5** suites.
 
 - <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go"><img src="https://img.shields.io/badge/Live--Queue--Backend--Go-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="Live-Queue-Backend-Go" /></a> &nbsp;<a href="https://github.com/ArtemPak289/Backend-Bootcamp-Go"><img src="https://img.shields.io/badge/Backend--Bootcamp--Go-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="Backend-Bootcamp-Go" /></a><br/>
   Real-time Gorilla WebSocket queue engine (Gin, Redis, Postgres) and **gRPC** auth microservices behind Nginx.
@@ -65,8 +67,8 @@ When IntelliJ and Docker finally close, you'll probably find me on Steam as [**I
 <br/>
 
 - **Where I've Shipped Code**
-  - **Anorbank** — Java Backend Developer Intern, BNPL Team (`Jul – Sep 2026 · Tashkent`)
-  - **Launch Lab 21** — Go Backend Developer Intern (`Nov 2025 – Feb 2026 · Tashkent`)
+  - **Anorbank** — Java Backend Developer Intern, BNPL Team (`Jul – Sep 2026 · Tashkent`) — Camunda BPMN contract generation, Java 17 → 21 migrations, `65% → 80%` unit coverage
+  - **Launch Lab 21** — Go Backend Developer Intern (`Nov 2025 – Feb 2026 · Tashkent`) — freelance marketplace MVP (Go, MongoDB, Docker, Azure)
 - **Learning &amp; Credentials**
   - **IT Park University (ITPU)** — B.Sc. Software Engineering (`Sep 2025 – Jun 2029`)
   - **School 21 (Tashkent)** — Backend Java track, 20+ projects (`Aug 2025 – Dec 2026`)
@@ -83,59 +85,53 @@ When IntelliJ and Docker finally close, you'll probably find me on Steam as [**I
 
 </details>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">✦ Tech Stack</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="40" height="40" alt="Java 21" /><br/><sub><b>Java 21</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="40" height="40" alt="Spring Boot" /><br/><sub><b>Spring Boot</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" height="40" alt="Go" /><br/><sub><b>Go</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" height="40" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="40" height="40" alt="Kafka" /><br/><sub><b>Kafka</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="40" height="40" alt="Redis" /><br/><sub><b>Redis</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" height="40" alt="MongoDB" /><br/><sub><b>MongoDB</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" height="40" alt="Docker" /><br/><sub><b>Docker</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="40" height="40" alt="Nginx" /><br/><sub><b>Nginx</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=azure&theme=dark" width="40" height="40" alt="Azure" /><br/><sub><b>Azure</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="40" height="40" alt="Linux" /><br/><sub><b>Linux</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git" /><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="40" height="40" alt="Maven" /><br/><sub><b>Maven</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="40" height="40" alt="Gradle" /><br/><sub><b>Gradle</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="40" height="40" alt="Grafana" /><br/><sub><b>Grafana</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="40" height="40" alt="PHP" /><br/><sub><b>PHP</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="40" height="40" alt="Laravel" /><br/><sub><b>Laravel</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="40" height="40" alt="C" /><br/><sub><b>C</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="40" height="40" alt="Python" /><br/><sub><b>Python</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="40" height="40" alt="C#" /><br/><sub><b>C#</b></sub></td>
-    <td align="center" width="108"><img src="https://skillicons.dev/icons?i=unity&theme=dark" width="40" height="40" alt="Unity" /><br/><sub><b>Unity</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="108"><img src="https://cdn.simpleicons.org/camunda/24292f/e6edf3" width="32" height="32" alt="Camunda" /><br/><sub><b>Camunda</b></sub></td>
-    <td align="center" width="108"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grpc/grpc-original.svg" width="32" height="32" alt="gRPC" /><br/><sub><b>gRPC</b></sub></td>
-    <td align="center" width="108"><img src="https://cdn.simpleicons.org/kong/24292f/e6edf3" width="32" height="32" alt="Kong" /><br/><sub><b>Kong</b></sub></td>
-    <td align="center" width="108"><img src="https://cdn.simpleicons.org/keycloak/24292f/e6edf3" width="32" height="32" alt="Keycloak" /><br/><sub><b>Keycloak</b></sub></td>
-    <td align="center" width="108"><img src="https://cdn.simpleicons.org/liquibase/24292f/e6edf3" width="32" height="32" alt="Liquibase" /><br/><sub><b>Liquibase</b></sub></td>
-    <td align="center" width="108"><img src="https://cdn.simpleicons.org/junit5/24292f/e6edf3" width="32" height="32" alt="JUnit 5" /><br/><sub><b>JUnit 5</b></sub></td>
-    <td align="center" width="108"><img src="https://cdn.simpleicons.org/sonar/24292f/e6edf3" width="32" height="32" alt="SonarQube" /><br/><sub><b>SonarQube</b></sub></td>
-  </tr>
-</table>
+<p align="center"><sub><i>Click any icon to visit its official site</i></sub></p>
 
----
+<p align="center">
+  <a href="https://dev.java/"><img src="./assets/tech/java.svg" width="96" height="92" alt="Java 21" /></a>&nbsp;
+  <a href="https://spring.io/projects/spring-boot"><img src="./assets/tech/spring.svg" width="96" height="92" alt="Spring Boot" /></a>&nbsp;
+  <a href="https://go.dev/"><img src="./assets/tech/go.svg" width="96" height="92" alt="Go" /></a>&nbsp;
+  <a href="https://www.postgresql.org/"><img src="./assets/tech/postgres.svg" width="96" height="92" alt="PostgreSQL" /></a>&nbsp;
+  <a href="https://kafka.apache.org/"><img src="./assets/tech/kafka.svg" width="96" height="92" alt="Kafka" /></a>&nbsp;
+  <a href="https://redis.io/"><img src="./assets/tech/redis.svg" width="96" height="92" alt="Redis" /></a>&nbsp;
+  <a href="https://www.mongodb.com/"><img src="./assets/tech/mongodb.svg" width="96" height="92" alt="MongoDB" /></a><br/>
+  <a href="https://www.docker.com/"><img src="./assets/tech/docker.svg" width="96" height="92" alt="Docker" /></a>&nbsp;
+  <a href="https://nginx.org/"><img src="./assets/tech/nginx.svg" width="96" height="92" alt="Nginx" /></a>&nbsp;
+  <a href="https://azure.microsoft.com/"><img src="./assets/tech/azure.svg" width="96" height="92" alt="Azure" /></a>&nbsp;
+  <a href="https://www.kernel.org/"><img src="./assets/tech/linux.svg" width="96" height="92" alt="Linux" /></a>&nbsp;
+  <a href="https://git-scm.com/"><img src="./assets/tech/git.svg" width="96" height="92" alt="Git" /></a>&nbsp;
+  <a href="https://maven.apache.org/"><img src="./assets/tech/maven.svg" width="96" height="92" alt="Maven" /></a>&nbsp;
+  <a href="https://gradle.org/"><img src="./assets/tech/gradle.svg" width="96" height="92" alt="Gradle" /></a><br/>
+  <a href="https://grafana.com/"><img src="./assets/tech/grafana.svg" width="96" height="92" alt="Grafana" /></a>&nbsp;
+  <a href="https://www.php.net/"><img src="./assets/tech/php.svg" width="96" height="92" alt="PHP" /></a>&nbsp;
+  <a href="https://laravel.com/"><img src="./assets/tech/laravel.svg" width="96" height="92" alt="Laravel" /></a>&nbsp;
+  <a href="https://en.cppreference.com/w/c"><img src="./assets/tech/c.svg" width="96" height="92" alt="C" /></a>&nbsp;
+  <a href="https://www.python.org/"><img src="./assets/tech/python.svg" width="96" height="92" alt="Python" /></a>&nbsp;
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="./assets/tech/csharp.svg" width="96" height="92" alt="C#" /></a>&nbsp;
+  <a href="https://unity.com/"><img src="./assets/tech/unity.svg" width="96" height="92" alt="Unity" /></a><br/>
+  <a href="https://camunda.com/"><img src="./assets/tech/camunda.svg" width="96" height="92" alt="Camunda" /></a>&nbsp;
+  <a href="https://grpc.io/"><img src="./assets/tech/grpc.svg" width="96" height="92" alt="gRPC" /></a>&nbsp;
+  <a href="https://konghq.com/"><img src="./assets/tech/kong.svg" width="96" height="92" alt="Kong" /></a>&nbsp;
+  <a href="https://www.keycloak.org/"><img src="./assets/tech/keycloak.svg" width="96" height="92" alt="Keycloak" /></a>&nbsp;
+  <a href="https://www.liquibase.com/"><img src="./assets/tech/liquibase.svg" width="96" height="92" alt="Liquibase" /></a>&nbsp;
+  <a href="https://junit.org/junit5/"><img src="./assets/tech/junit5.svg" width="96" height="92" alt="JUnit 5" /></a>&nbsp;
+  <a href="https://www.sonarsource.com/products/sonarqube/"><img src="./assets/tech/sonarqube.svg" width="96" height="92" alt="SonarQube" /></a>
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">✦ GitHub Pulse</h3>
 
 <p align="center">
-  <img height="168" src="https://streak-stats.demolab.com?user=ArtemPak289&background=0D1117&border=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game,Shooter,Tower-Defense&hide=shaderlab,html,css,hlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" alt="Most Used Languages" />
+  <a href="https://github.com/ArtemPak289"><img height="168" src="https://streak-stats.demolab.com?user=ArtemPak289&background=0D1117&border=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak Stats" /></a>
+  <a href="https://github.com/ArtemPak289?tab=repositories"><img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArtemPak289&layout=compact&langs_count=6&exclude_repo=Horror-game,Shooter,Tower-Defense&hide=shaderlab,html,css,hlsl&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=21262d" alt="Most Used Languages" /></a>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">✦ Find Me</h3>
 
@@ -150,5 +146,5 @@ When IntelliJ and Docker finally close, you'll probably find me on Steam as [**I
 <br/>
 
 <p align="center">
-  <sub><em>"The light shines in the darkness, and the darkness has not overcome it."</em> — <strong>John 1:5</strong></sub>
+  <img src="./assets/footer-quote.svg" width="760" alt="John 1:5 — The light shines in the darkness, and the darkness has not overcome it." />
 </p>

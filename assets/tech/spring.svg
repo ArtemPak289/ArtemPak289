@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 92" width="96" height="92" role="img" aria-label="Spring Boot">
+  <defs>
+    <linearGradient id="bg_spring" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171d26"/>
+      <stop offset="100%" stop-color="#0f141b"/>
+    </linearGradient>
+    <radialGradient id="gl_spring" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#6db33f" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6db33f" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes topShimmer_spring {
+        0%, 62%, 100% { opacity: 0.16; }
+        80% { opacity: 0.90; }
+      }
+      @keyframes glowWave_spring {
+        0%, 58%, 100% { opacity: 0.25; }
+        80% { opacity: 0.85; }
+      }
+      .sh_spring { animation: topShimmer_spring 5.6s ease-in-out 0.22s infinite; }
+      .gw_spring { animation: glowWave_spring 5.6s ease-in-out 0.22s infinite; }
+    </style>
+  </defs>
+
+  <!-- Sleek obsidian card with subtle pixel corner ticks -->
+  <rect x="1" y="1" width="94" height="90" rx="10" fill="url(#bg_spring)" stroke="#252c36" stroke-width="1"/>
+  <rect class="gw_spring" x="2" y="2" width="92" height="88" rx="9" fill="url(#gl_spring)"/>
+
+  <!-- Subtle animated top-edge glint -->
+  <line class="sh_spring" x1="16" y1="1.5" x2="80" y2="1.5" stroke="#6db33f" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Crisp 2px pixel corner notches -->
+  <g fill="#484f58" shape-rendering="crispEdges" opacity="0.65">
+    <rect x="7" y="7" width="2" height="2"/>
+    <rect x="87" y="7" width="2" height="2"/>
+    <rect x="7" y="83" width="2" height="2"/>
+    <rect x="87" y="83" width="2" height="2"/>
+  </g>
+
+  <!-- Official vector icon -->
+  <svg x="31.0" y="16.0" width="34" height="34" viewBox="0 0 128 128">
+    <path d="M116.452 6.643a59.104 59.104 0 01-6.837 12.136A64.249 64.249 0 0064.205-.026C28.984-.026 0 28.982 0 64.242a64.316 64.316 0 0019.945 46.562l2.368 2.1a64.22 64.22 0 0041.358 15.122c33.487 0 61.637-26.24 64.021-59.683 1.751-16.371-3.051-37.077-11.24-61.7zM29.067 111.17a5.5 5.5 0 01-4.269 2.034c-3.018 0-5.487-2.484-5.487-5.502 0-3.017 2.485-5.501 5.487-5.501 1.25 0 2.485.433 3.452 1.234 2.351 1.9 2.718 5.384.817 7.735zm87.119-19.238c-15.843 21.122-49.68 14.003-71.376 15.02 0 0-3.852.234-7.721.867 0 0 1.45-.617 3.335-1.334 15.226-5.301 22.43-6.335 31.685-11.086 17.427-8.869 34.654-28.274 38.24-48.463-6.637 19.422-26.75 36.11-45.077 42.895-12.557 4.635-35.238 9.136-35.238 9.136l-.917-.484c-15.442-7.518-15.91-40.977 12.157-51.78 12.291-4.735 24.048-2.134 37.323-5.302 14.175-3.367 30.568-14.004 37.238-27.874 7.471 22.19 16.46 56.932.35 78.405z" fill="#77bc1f"/>
+  </svg>
+
+  <!-- Crisp centered label -->
+  <text x="48" y="75" text-anchor="middle" fill="#d0d7de" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.2">Spring Boot</text>
+</svg>
