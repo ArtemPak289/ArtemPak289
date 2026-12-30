@@ -1,52 +1,55 @@
 <p align="center">
+  <img src="./assets/folio/triptych.svg" width="100%" alt="Artyom Pak — Java and Go backend engineer. Three Gothic arches frame Gustave Doré’s angel, the Crucifixion and Ezekiel’s vision." />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/artem-pak-541b91372/"><img width="90" src="./assets/folio/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://t.me/Artem20077"><img width="90" src="./assets/folio/telegram.svg" alt="Telegram" /></a>
+  <a href="mailto:artempak85@icloud.com"><img width="90" src="./assets/folio/email.svg" alt="Email Artyom" /></a>
+</p>
+
+<p align="center">
+  I’m based in <b>Tashkent, Uzbekistan</b>.<br />
+  I build Java and Go services with PostgreSQL and teach programming at IT Step Academy.
+</p>
+
+<h3 align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-dark.svg" width="100%" alt="Fiat Lux — a pixel art seraph above a Gothic cathedral" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/folio/works-light.svg" />
+    <img src="./assets/folio/works.svg" width="580" alt="Selected work" />
   </picture>
-</p>
-
-<h1 align="center">Artyom Pak</h1>
-<p align="center"><b>Backend engineer · Java &amp; Go · Tashkent, Uzbekistan</b></p>
+</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/artem-pak-541b91372/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://t.me/Artem20077">Telegram</a> &nbsp; · &nbsp;
-  <a href="mailto:artempak85@icloud.com">Email</a>
-</p>
-
-I build services in Java and Go. I like questions that come up when two people click at once. Who gets the last reward? Which client gets called next? The projects below show how I work through those questions.
-
-## Selected work
-
-<p align="center">
-  <a href="https://github.com/ArtemPak289/Pet-Care-Scheduler/tree/develop"><img width="398" src="./assets/projects/pet-care-feature.svg" alt="Pet Care Scheduler — Plan visits and flag overdue checkups." /></a>
-  <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go/tree/develop"><img width="398" src="./assets/projects/queue-feature.svg" alt="Live Queue — Call the next ticket and sync every screen." /></a>
-  <a href="https://github.com/ArtemPak289/Household-Recycling-Tracker/tree/develop"><img width="398" src="./assets/projects/eco-feature.svg" alt="EcoPoints — Track recycling and redeem rewards." /></a>
-  <a href="https://github.com/ArtemPak289/SQL-BOOTCAMP/tree/develop"><img width="398" src="./assets/projects/sql-feature.svg" alt="SQL Bootcamp — Test 100 exercises, including deadlocks." /></a>
+  <a href="https://github.com/ArtemPak289/Pet-Care-Scheduler/tree/develop"><img width="404" src="./assets/projects/pet-care-feature.svg" alt="Pet Care Scheduler — Java, Spring Boot and React. Plan visits and spot overdue checkups." /></a>
+  <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go/tree/develop"><img width="404" src="./assets/projects/queue-feature.svg" alt="Live Queue — Go, Redis and WebSocket. Call the next ticket and sync waiting room screens." /></a>
+  <a href="https://github.com/ArtemPak289/Household-Recycling-Tracker/tree/develop"><img width="404" src="./assets/projects/eco-feature.svg" alt="EcoPoints — Java, Spring Boot and JPA. Track recycling and redeem community rewards." /></a>
+  <a href="https://github.com/ArtemPak289/SQL-BOOTCAMP/tree/develop"><img width="404" src="./assets/projects/sql-feature.svg" alt="SQL Bootcamp — PostgreSQL and Python. Test 100 exercises, including deadlocks." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ArtemPak289/Go-Bootcamp/tree/develop">Go exercises</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ArtemPak289/Cosmetics-Warehouse-Search-System/tree/develop">Cosmetics inventory</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ArtemPak289/silk-way-tourism-bureau/tree/develop">Silk Way tours</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ArtemPak289?tab=repositories">All repositories</a>
+  <a href="https://github.com/ArtemPak289/Go-Bootcamp/tree/develop">Go&nbsp;Bootcamp</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289/Cosmetics-Warehouse-Search-System/tree/develop">Cosmetics&nbsp;inventory</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289/silk-way-tourism-bureau/tree/develop">Silk&nbsp;Way&nbsp;tours</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289?tab=repositories">All&nbsp;repositories</a>
 </p>
 
-## Experience
-
-<img align="right" width="144" src="./assets/about-angel.svg" alt="" />
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/folio/experience-light.svg" />
+    <img src="./assets/folio/experience.svg" width="580" alt="Experience" />
+  </picture>
+</h3>
 
 **Anorbank · Java backend intern**<br />
-July–September 2026, Tashkent
+July–September 2026 · Tashkent
 
 I worked on contract generation with Camunda BPMN, migrated services from Java 17 to 21 and helped raise unit test coverage from 65% to 80%.
 
 **Launch Lab 21 · Go backend intern**<br />
-November 2025–February 2026, Tashkent
+November 2025–February 2026 · Tashkent
 
 I helped build a freelance marketplace using Go, MongoDB, Docker and Azure.
-
-<br clear="both" />
 
 <details>
 <summary><b>Education, teaching and hackathons</b></summary>
@@ -60,7 +63,12 @@ I helped build a freelance marketplace using Go, MongoDB, Docker and Azure.
 
 </details>
 
-## After hours
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/folio/hours-light.svg" />
+    <img src="./assets/folio/hours.svg" width="580" alt="After hours" />
+  </picture>
+</h3>
 
 I spend my spare time on indie games, low-level C and dark fantasy pixel art. Try [Pong](https://github.com/ArtemPak289/Pong-game/tree/develop) or [Snake](https://github.com/ArtemPak289/Console-Snake/tree/develop), or find me on [Steam](https://steamcommunity.com/id/Brian10199385072/).
 
@@ -84,5 +92,8 @@ The language chart compares the six largest included languages by bytes of code 
 </p>
 </details>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-<p align="center"><img src="./assets/footer-quote.svg" width="760" alt="John 1:5 — The light shines in the darkness, and the darkness has not overcome it." /></p>
+<p align="center">
+  <img src="./assets/folio/light.svg" width="100%" alt="John 1:5 — The light shines in the darkness, and the darkness has not overcome it." />
+</p>
+
+<p align="center"><sub>Engravings by <a href="./assets/folio/README.md">Gustave Doré</a></sub></p>
