@@ -1,188 +1,88 @@
-<!-- Animated Hero Banner -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-dark.svg" width="100%" alt="Monochrome pixel art Biblical Seraphim &amp; Gothic cathedral — FIAT LUX // 289" />
+    <img src="./assets/banner-dark.svg" width="100%" alt="Fiat Lux — a pixel art seraph above a Gothic cathedral" />
   </picture>
 </p>
 
-<h1 align="center">Hey, I'm Artyom</h1>
-
-<h3 align="center">Backend Engineer · Builder · Night Owl</h3>
-
-<p align="center">
-  <a href="https://github.com/ArtemPak289">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=680&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=1F2328&center=true&vCenter=true&repeat=true&width=680&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" />
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=680&lines=Java+21+%26+Go+%C2%B7+Forging+backends+that+don%27t+fold+under+load;Dark+fantasy%2C+late-night+commits+%26+clean+architecture;Student+by+day%2C+distributed+systems+builder+by+night;Ask+me+about+Kafka%2C+gRPC%2C+or+381+hrs+of+7+Days+to+Die" alt="Typing SVG" />
-    </picture>
-  </a>
-</p>
+<h1 align="center">Artyom Pak</h1>
+<p align="center"><b>Backend engineer · Java &amp; Go · Tashkent, Uzbekistan</b></p>
 
 <p align="center">
-  <sub>Java &amp; Go backends, indie games &amp; C11 — leaving code cleaner than I found it.</sub>
+  <a href="https://www.linkedin.com/in/artem-pak-541b91372/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://t.me/Artem20077">Telegram</a> &nbsp; · &nbsp;
+  <a href="mailto:artempak85@icloud.com">Email</a>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+I build services in Java and Go. I like questions that come up when two people click at once. Who gets the last reward? Which client gets called next? The projects below show how I work through those questions.
 
-<h3 align="center">✦ About Me</h3>
+## Selected work
 
-<img align="right" width="240" src="./assets/about-angel.svg" alt="Animated monochrome pixel art armored archangel with greatsword" />
-
-Hey — I'm **Artyom** (`ArtemPak289`), a backend engineer from Tashkent with a soft spot for dark fantasy, pixel art, and systems built to endure.
-
-<p>
-› <strong>Craft</strong> — distributed backends in <strong>Java 21 / Spring Boot</strong> and <strong>Go</strong> (Kafka, gRPC, PostgreSQL)<br/>
-› <strong>Journey</strong> — Software Engineering @ <strong>ITPU</strong> &amp; <strong>School 21</strong>; shipped FinTech BNPL workflows at <strong>Anorbank</strong> &amp; cloud MVPs at <strong>Launch Lab 21</strong><br/>
-› <strong>Teaching</strong> — mentoring on weekends at <strong>IT Step Academy</strong> (C#, Unity, Python) and curating <strong>School 21</strong> intensives<br/>
-› <strong>Off-duty</strong> — tinkering with indie games, low-level C11 &amp; late-night side projects<br/>
-› <strong>Ethos</strong> — <em>write clean code, test what matters, never ship something you'd hate debugging at 2 AM</em>
+<p align="center">
+  <a href="https://github.com/ArtemPak289/Pet-Care-Scheduler/tree/develop"><img width="398" src="./assets/projects/pet-care-feature.svg" alt="Pet Care Scheduler — Plan visits and flag overdue checkups." /></a>
+  <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go/tree/develop"><img width="398" src="./assets/projects/queue-feature.svg" alt="Live Queue — Call the next ticket and sync every screen." /></a>
+  <a href="https://github.com/ArtemPak289/Household-Recycling-Tracker/tree/develop"><img width="398" src="./assets/projects/eco-feature.svg" alt="EcoPoints — Track recycling and redeem rewards." /></a>
+  <a href="https://github.com/ArtemPak289/SQL-BOOTCAMP/tree/develop"><img width="398" src="./assets/projects/sql-feature.svg" alt="SQL Bootcamp — Test 100 exercises, including deadlocks." /></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/ArtemPak289/Go-Bootcamp/tree/develop">Go exercises</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289/Cosmetics-Warehouse-Search-System/tree/develop">Cosmetics inventory</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289/silk-way-tourism-bureau/tree/develop">Silk Way tours</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289?tab=repositories">All repositories</a>
+</p>
+
+## Experience
+
+<img align="right" width="144" src="./assets/about-angel.svg" alt="" />
+
+**Anorbank · Java backend intern**<br />
+July–September 2026, Tashkent
+
+I worked on contract generation with Camunda BPMN, migrated services from Java 17 to 21 and helped raise unit test coverage from 65% to 80%.
+
+**Launch Lab 21 · Go backend intern**<br />
+November 2025–February 2026, Tashkent
+
+I helped build a freelance marketplace using Go, MongoDB, Docker and Azure.
 
 <br clear="both" />
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">✦ Currently</h3>
-
-<img align="right" width="165" src="./assets/relic-emblem.svg" alt="Animated monochrome pixel art gothic flaming sword and codex" />
-
-<p>
-› <strong>Building</strong> — Java 21 / Spring Boot &amp; Go backend systems with Kafka, gRPC &amp; PostgreSQL<br/>
-› <strong>Sharpening</strong> — system design, database concurrency &amp; clean testing habits<br/>
-› <strong>Playing</strong> — <em>7 Days to Die</em> (<code>381+ hrs</code>), <em>Terraria</em> &amp; <em>Stardew Valley</em> on Steam as <a href="https://steamcommunity.com/id/Brian10199385072/"><strong>Iscariot</strong></a><br/>
-› <strong>Listening</strong> — late-night alt-rock &amp; dark moody tracks on <a href="https://music.yandex.ru/playlists/lk.9440d967-0d5b-4a9f-9435-0375cc600596"><strong>Yandex Music</strong></a>
-</p>
-
-<br clear="both" />
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">✦ Things I've Built</h3>
-
-<p align="center"><sub><i>Click any card to open the repository</i></sub></p>
-
-<p align="center">
-  <a href="https://github.com/ArtemPak289/powerbank-sharing-mvp"><img src="./assets/projects/powerbank-sharing-mvp.svg" width="405" alt="powerbank-sharing-mvp" /></a>&nbsp;
-  <a href="https://github.com/ArtemPak289/Currency-exchange-rate-service"><img src="./assets/projects/currency-fx.svg" width="405" alt="Currency-exchange-rate-service" /></a>
-  <a href="https://github.com/ArtemPak289/Java-Bootcamp"><img src="./assets/projects/java-bootcamp.svg" width="405" alt="Java-Bootcamp" /></a>&nbsp;
-  <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go"><img src="./assets/projects/live-queue-go.svg" width="405" alt="Live-Queue-Backend-Go" /></a>
-  <a href="https://github.com/ArtemPak289/Backend-Bootcamp-Go"><img src="./assets/projects/backend-bootcamp-go.svg" width="405" alt="Backend-Bootcamp-Go" /></a>&nbsp;
-  <a href="https://github.com/ArtemPak289/SQL-BOOTCAMP"><img src="./assets/projects/sql-bootcamp.svg" width="405" alt="SQL-BOOTCAMP" /></a>
-</p>
 
 <details>
-<summary><b>Side Quests, Hackathons &amp; Background</b></summary>
-<br/>
+<summary><b>Education, teaching and hackathons</b></summary>
 
-- **Where I've Shipped Code**
-  - **Anorbank** — Java Backend Developer Intern, BNPL Team (`Jul – Sep 2026 · Tashkent`) — Camunda BPMN contract generation, Java 17 → 21 migrations, `65% → 80%` unit coverage
-  - **Launch Lab 21** — Go Backend Developer Intern (`Nov 2025 – Feb 2026 · Tashkent`) — freelance marketplace MVP (Go, MongoDB, Docker, Azure)
-- **Learning &amp; Credentials**
-  - **IT Park University (ITPU)** — B.Sc. Software Engineering (`Sep 2025 – Jun 2029`)
-  - **School 21 (Tashkent)** — Backend Java track, 20+ projects (`Aug 2025 – Dec 2026`)
-  - **EPAM Lab** — Java Development Course (`207h · 97–99%`)
-  - **Alif Academy** — PHP / Laravel Backend (`Jul – Oct 2026`)
-  - **English** — B2 (`IELTS 6.5`, studying in English) · **Russian** — Native
-- **Hackathons &amp; Community**
-  - **National AI Hackathon** (`Nov 2026`) — **7th / 60 teams** · Go backend &amp; ML integration
-  - **Paynet Hackathon** (`Feb 2026`) — **Team Lead · 6th / 30+ teams**
-  - **IT Step Academy** — Part-time instructor (C#, Unity, Python)
-  - **School 21 &amp; AI Incubator** — Group Curator (Lead on 3 of 4 intensives) &amp; Coordinator
-- **More Repos (Full-Stack, C11 &amp; Games)**
-  - [`Household-Recycling-Tracker`](https://github.com/ArtemPak289/Household-Recycling-Tracker) · [`decimal`](https://github.com/ArtemPak289/decimal) · [`matrix`](https://github.com/ArtemPak289/matrix) · [`simple-bash-utils`](https://github.com/ArtemPak289/simple-bash-utils) · [`string-plus`](https://github.com/ArtemPak289/string-plus) · [`Console-Snake`](https://github.com/ArtemPak289/Console-Snake) · [`Pong-game`](https://github.com/ArtemPak289/Pong-game) · [`Horror-game`](https://github.com/ArtemPak289/Horror-game)
+- I study software engineering at IT Park University and completed 20+ projects on the Java backend track at School 21.
+- I studied Java at EPAM Lab and PHP and Laravel at Alif Academy.
+- I teach C#, Unity and Python at IT Step Academy and have helped coordinate School 21 and AI Incubator intensives.
+- My team placed seventh out of 60 at the National AI Hackathon in November 2026. I worked on Go services and ML integration.
+- I led a team to sixth place out of more than 30 teams at the Paynet Hackathon in February 2026.
+- I speak Russian natively and study in English (IELTS 6.5).
 
 </details>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+## After hours
 
-<h3 align="center">✦ Tech Stack</h3>
+I spend my spare time on indie games, low-level C and dark fantasy pixel art. Try [Pong](https://github.com/ArtemPak289/Pong-game/tree/develop) or [Snake](https://github.com/ArtemPak289/Console-Snake/tree/develop), or find me on [Steam](https://steamcommunity.com/id/Brian10199385072/).
 
-<p align="center"><sub><i>Click any card to visit its official site</i></sub></p>
-
-<p align="center"><sub><code>CORE STACK</code></sub></p>
-
-<p align="center">
-  <a href="https://dev.java/"><img src="./assets/tech/java.svg" width="108" height="104" alt="Java 21" /></a>
-  <a href="https://spring.io/projects/spring-boot"><img src="./assets/tech/spring.svg" width="108" height="104" alt="Spring Boot" /></a>
-  <a href="https://go.dev/"><img src="./assets/tech/go.svg" width="108" height="104" alt="Go" /></a>
-  <a href="https://www.postgresql.org/"><img src="./assets/tech/postgres.svg" width="108" height="104" alt="PostgreSQL" /></a>
-  <a href="https://kafka.apache.org/"><img src="./assets/tech/kafka.svg" width="108" height="104" alt="Kafka" /></a>
-  <a href="https://redis.io/"><img src="./assets/tech/redis.svg" width="108" height="104" alt="Redis" /></a>
-  <a href="https://www.docker.com/"><img src="./assets/tech/docker.svg" width="108" height="104" alt="Docker" /></a>
-  <a href="https://grpc.io/"><img src="./assets/tech/grpc.svg" width="108" height="104" alt="gRPC" /></a>
-  <a href="https://camunda.com/"><img src="./assets/tech/camunda.svg" width="108" height="104" alt="Camunda" /></a>
-  <a href="https://konghq.com/"><img src="./assets/tech/kong.svg" width="108" height="104" alt="Kong" /></a>
-  <a href="https://www.keycloak.org/"><img src="./assets/tech/keycloak.svg" width="108" height="104" alt="Keycloak" /></a>
-  <a href="https://www.liquibase.com/"><img src="./assets/tech/liquibase.svg" width="108" height="104" alt="Liquibase" /></a>
-  <a href="https://junit.org/junit5/"><img src="./assets/tech/junit5.svg" width="108" height="104" alt="JUnit 5" /></a>
-  <a href="https://www.sonarsource.com/products/sonarqube/"><img src="./assets/tech/sonarqube.svg" width="108" height="104" alt="SonarQube" /></a>
-</p>
-
-<p align="center"><sub><code>INFRASTRUCTURE &amp; SIDE QUESTS</code></sub></p>
-
-<p align="center">
-  <a href="https://www.mongodb.com/"><img src="./assets/tech/mongodb.svg" width="108" height="104" alt="MongoDB" /></a>
-  <a href="https://nginx.org/"><img src="./assets/tech/nginx.svg" width="108" height="104" alt="Nginx" /></a>
-  <a href="https://azure.microsoft.com/"><img src="./assets/tech/azure.svg" width="108" height="104" alt="Azure" /></a>
-  <a href="https://www.kernel.org/"><img src="./assets/tech/linux.svg" width="108" height="104" alt="Linux" /></a>
-  <a href="https://git-scm.com/"><img src="./assets/tech/git.svg" width="108" height="104" alt="Git" /></a>
-  <a href="https://maven.apache.org/"><img src="./assets/tech/maven.svg" width="108" height="104" alt="Maven" /></a>
-  <a href="https://gradle.org/"><img src="./assets/tech/gradle.svg" width="108" height="104" alt="Gradle" /></a>
-  <a href="https://grafana.com/"><img src="./assets/tech/grafana.svg" width="108" height="104" alt="Grafana" /></a>
-  <a href="https://www.php.net/"><img src="./assets/tech/php.svg" width="108" height="104" alt="PHP" /></a>
-  <a href="https://laravel.com/"><img src="./assets/tech/laravel.svg" width="108" height="104" alt="Laravel" /></a>
-  <a href="https://en.cppreference.com/w/c"><img src="./assets/tech/c.svg" width="108" height="104" alt="C" /></a>
-  <a href="https://www.python.org/"><img src="./assets/tech/python.svg" width="108" height="104" alt="Python" /></a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="./assets/tech/csharp.svg" width="108" height="104" alt="C#" /></a>
-  <a href="https://unity.com/"><img src="./assets/tech/unity.svg" width="108" height="104" alt="Unity" /></a>
-</p>
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">✦ GitHub Pulse</h3>
-
-<p align="center">
-  <a href="https://github.com/ArtemPak289">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ArtemPak289&background=0D1117&border=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ArtemPak289&background=FFFFFF&border=D0D7DE&ring=1F2328&fire=1F2328&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=57606A&sideLabels=57606A&dates=6E7681" />
-      <img height="168" src="https://streak-stats.demolab.com?user=ArtemPak289&background=0D1117&border=21262D&ring=E6EDF3&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak Stats" />
-    </picture>
-  </a>
-  <a href="https://github.com/ArtemPak289?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
-      <img height="168" src="./assets/langs-dark.svg" alt="Most Used Languages" />
-    </picture>
-  </a>
-</p>
+<details>
+<summary><b>Language and contribution charts</b></summary>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
-    <img src="./assets/snake-dark.svg" width="100%" alt="Monochrome pixel contribution snake" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+    <img width="374" src="./assets/langs-dark.svg" alt="Languages across my repositories" />
   </picture>
 </p>
 
+The language chart compares the six largest included languages by bytes of code in my public repositories. The [generator](./.github/scripts/update_langs.py) lists the exclusions.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img src="./assets/snake-dark.svg" width="100%" alt="A pixel snake crossing my contribution graph" />
+  </picture>
+</p>
+</details>
+
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">✦ Find Me</h3>
-
-<p align="center">
-  <a href="https://t.me/Artem20077"><img src="./assets/social/telegram.svg" width="148" height="48" alt="Telegram @Artem20077" /></a>
-  <a href="https://www.linkedin.com/in/artem-pak-541b91372/"><img src="./assets/social/linkedin.svg" width="142" height="48" alt="LinkedIn Artyom Pak" /></a>
-  <a href="mailto:artempak85@icloud.com"><img src="./assets/social/email.svg" width="198" height="48" alt="Email artempak85@icloud.com" /></a>
-  <a href="https://steamcommunity.com/id/Brian10199385072/"><img src="./assets/social/steam.svg" width="128" height="48" alt="Steam Iscariot" /></a>
-  <a href="https://music.yandex.ru/playlists/lk.9440d967-0d5b-4a9f-9435-0375cc600596"><img src="./assets/social/yandex-music.svg" width="150" height="48" alt="Yandex Music My Favorites" /></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="./assets/footer-quote.svg" width="760" alt="John 1:5 — The light shines in the darkness, and the darkness has not overcome it." />
-</p>
+<p align="center"><img src="./assets/footer-quote.svg" width="760" alt="John 1:5 — The light shines in the darkness, and the darkness has not overcome it." /></p>

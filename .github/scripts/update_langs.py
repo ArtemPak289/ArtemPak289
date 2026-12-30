@@ -3,23 +3,13 @@
 
 import json
 import os
-import urllib.error
+from xml.sax.saxutils import escape
 import urllib.request
 
 USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER") or "ArtemPak289"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 EXCLUDE_REPOS = {"Horror-game", "Shooter", "Tower-Defense"}
 EXCLUDE_LANGS = {"ShaderLab", "HTML", "CSS", "HLSL"}
-
-# Verified fallback from live stats snapshot if unauthenticated API is rate-limited
-FALLBACK_LANGS = [
-    ("Go", 38.63),
-    ("Java", 32.36),
-    ("PHP", 12.02),
-    ("C", 8.45),
-    ("TypeScript", 6.59),
-    ("Shell", 1.95),
-]
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "assets")
 
@@ -34,28 +24,29 @@ def gh_get_json(url: str):
 
 
 def fetch_top_langs():
-    try:
-        repos = gh_get_json(f"https://api.github.com/users/{USERNAME}/repos?per_page=100")
-        totals = {}
+    """Return shares within the six largest languages of public, original repositories."""
+    totals = {}
+    page = 1
+    while True:
+        repos = gh_get_json(
+            f"https://api.github.com/users/{USERNAME}/repos?type=owner&per_page=100&page={page}"
+        )
         for repo in repos:
             if repo.get("fork") or repo.get("name") in EXCLUDE_REPOS:
                 continue
-            lang_url = repo.get("languages_url")
-            if not lang_url:
+            if repo.get("private") or repo["owner"]["login"].casefold() != USERNAME.casefold():
                 continue
-            langs = gh_get_json(lang_url)
-            for lang, num_bytes in langs.items():
-                if lang in EXCLUDE_LANGS:
-                    continue
-                totals[lang] = totals.get(lang, 0) + int(num_bytes)
-        if not totals:
-            return FALLBACK_LANGS
-        ranked = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)[:6]
-        total_bytes = sum(b for _, b in ranked)
-        return [(lang, round(b * 100.0 / total_bytes, 2)) for lang, b in ranked]
-    except Exception as exc:
-        print(f"Using fallback languages snapshot ({exc})")
-        return FALLBACK_LANGS
+            url = f"https://api.github.com/repos/{USERNAME}/{repo['name']}/languages"
+            for lang, count in gh_get_json(url).items():
+                if lang not in EXCLUDE_LANGS and count > 0:
+                    totals[lang] = totals.get(lang, 0) + count
+        if len(repos) < 100:
+            break
+        page += 1
+
+    ranked = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:6]
+    total_bytes = sum(count for _, count in ranked)
+    return [(lang, round(count * 100 / total_bytes, 2)) for lang, count in ranked]
 
 
 def chamfer_poly(x0: int, y0: int, x1: int, y1: int, c: int) -> str:
@@ -121,7 +112,7 @@ def render_card(langs, out_path: str, dark: bool):
         ly = 84 + row * 24
         legend.append(
             f'<rect x="{lx}" y="{ly - 7}" width="7" height="7" fill="{shades[i % len(shades)]}"/>'
-            f'<text x="{lx + 14}" y="{ly}" fill="{label_col}" font-family="\'SF Mono\', \'JetBrains Mono\', ui-monospace, Menlo, Consolas, monospace" font-size="11.2" font-weight="600">{lang}</text>'
+            f'<text x="{lx + 14}" y="{ly}" fill="{label_col}" font-family="\'SF Mono\', \'JetBrains Mono\', ui-monospace, Menlo, Consolas, monospace" font-size="11.2" font-weight="600">{escape(lang)}</text>'
             f'<text x="{lx + 150}" y="{ly}" text-anchor="end" fill="{pct_col}" font-family="\'SF Mono\', \'JetBrains Mono\', ui-monospace, Menlo, Consolas, monospace" font-size="10.8">{pct:.1f}%</text>'
         )
 
@@ -162,7 +153,7 @@ def render_card(langs, out_path: str, dark: bool):
 
   <!-- Header text -->
   <text x="20" y="22" fill="{title_col}" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">&#x2726; LANGUAGES</text>
-  <text x="{w - 20}" y="22" text-anchor="end" fill="{meta_col}" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">[ BACKEND ]</text>
+  <text x="{w - 20}" y="22" text-anchor="end" fill="{meta_col}" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">[ TOP SIX ]</text>
 
   <!-- Crisp segmented pixel bar -->
   <rect x="{bx - 1}" y="{by - 1}" width="{bw + 2}" height="{bh + 2}" fill="{track_bg}" stroke="{inner_border}" stroke-width="1" shape-rendering="crispEdges"/>
@@ -186,7 +177,14 @@ def render_card(langs, out_path: str, dark: bool):
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
-    langs = fetch_top_langs()
+    try:
+        langs = fetch_top_langs()
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        print(f"GitHub statistics unavailable. Keeping existing cards ({exc})")
+        return
+    if not langs:
+        print("No language data. Keeping existing cards.")
+        return
     print("Top languages:", langs)
     render_card(langs, os.path.join(OUT_DIR, "langs-dark.svg"), dark=True)
     render_card(langs, os.path.join(OUT_DIR, "langs-light.svg"), dark=False)
