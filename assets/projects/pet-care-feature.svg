@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="168" viewBox="0 0 420 168" role="img" aria-label="Pet Care Scheduler">
+  <rect x="3" y="3" width="414" height="162" rx="14" fill="#111720" stroke="#303943"/>
+  <g fill="#ffcc9e">
+    <path d="M25 24h14v3H28v11h-3zm368 106h3v14h-14v-3h11z" opacity=".65"/>
+    <g transform="translate(327 39) scale(.96)" shape-rendering="crispEdges"><path d="M12 0h8v4h4v12H12zm16 0h8v4h4v12H28zM0 12h8v4h4v12H4v-4H0zm44 0h8v12h-4v4h-8V16h4zM20 20h12v4h4v4h4v4h4v12h-4v4h-8v-4H20v4h-8v-4H8V32h4v-4h4v-4h4z"/></g>
+    <path d="M25 113h365v1H25z" opacity=".24"/>
+    <text x="46" y="34" font-family="monospace" font-size="11" letter-spacing="1.7">01 / CARE</text>
+    <text x="25" y="141" font-family="monospace" font-size="12" letter-spacing="1">JAVA   /   SPRING BOOT   /   REACT</text>
+  </g>
+  <text x="24" y="72" font-family="Georgia,serif" font-size="30" fill="#faf6ec">Pet Care Scheduler</text>
+  <text x="25" y="97" font-family="Arial,sans-serif" font-size="14" fill="#c7ced9">Plan visits and flag overdue checkups.</text>
+</svg>
