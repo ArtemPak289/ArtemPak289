@@ -6,7 +6,7 @@
 </p>
 
 <h1 align="center">Artyom Pak</h1>
-<p align="center"><b>Backend engineer · Java &amp; Go · Tashkent, Uzbekistan</b></p>
+<p align="center"><b>Backend engineer · Java &amp; Go · Tashkent,&nbsp;Uzbekistan</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/artem-pak-541b91372/">LinkedIn</a> &nbsp; · &nbsp;
@@ -19,17 +19,17 @@ I build services in Java and Go. I like questions that come up when two people c
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/ArtemPak289/Pet-Care-Scheduler/tree/develop"><img width="398" src="./assets/projects/pet-care-feature.svg" alt="Pet Care Scheduler — Plan visits and flag overdue checkups." /></a>
-  <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go/tree/develop"><img width="398" src="./assets/projects/queue-feature.svg" alt="Live Queue — Call the next ticket and sync every screen." /></a>
-  <a href="https://github.com/ArtemPak289/Household-Recycling-Tracker/tree/develop"><img width="398" src="./assets/projects/eco-feature.svg" alt="EcoPoints — Track recycling and redeem rewards." /></a>
-  <a href="https://github.com/ArtemPak289/SQL-BOOTCAMP/tree/develop"><img width="398" src="./assets/projects/sql-feature.svg" alt="SQL Bootcamp — Test 100 exercises, including deadlocks." /></a>
+  <a href="https://github.com/ArtemPak289/Pet-Care-Scheduler/tree/develop"><img width="398" src="./assets/projects/pet-care-feature.svg" alt="Pet Care Scheduler — Plan visits and flag overdue checkups for each pet." /></a>
+  <a href="https://github.com/ArtemPak289/Live-Queue-Backend-Go/tree/develop"><img width="398" src="./assets/projects/queue-feature.svg" alt="Live Queue — Call the next ticket and keep waiting room screens in sync." /></a>
+  <a href="https://github.com/ArtemPak289/Household-Recycling-Tracker/tree/develop"><img width="398" src="./assets/projects/eco-feature.svg" alt="EcoPoints — Track household recycling and redeem rewards." /></a>
+  <a href="https://github.com/ArtemPak289/SQL-BOOTCAMP/tree/develop"><img width="398" src="./assets/projects/sql-feature.svg" alt="SQL Bootcamp — Run 100 exercises, including database deadlock tests." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ArtemPak289/Go-Bootcamp/tree/develop">Go exercises</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ArtemPak289/Cosmetics-Warehouse-Search-System/tree/develop">Cosmetics inventory</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ArtemPak289/silk-way-tourism-bureau/tree/develop">Silk Way tours</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ArtemPak289?tab=repositories">All repositories</a>
+  <a href="https://github.com/ArtemPak289/Go-Bootcamp/tree/develop">Go&nbsp;exercises</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289/Cosmetics-Warehouse-Search-System/tree/develop">Cosmetics&nbsp;inventory</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289/silk-way-tourism-bureau/tree/develop">Silk&nbsp;Way&nbsp;tours</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ArtemPak289?tab=repositories">All&nbsp;repositories</a>
 </p>
 
 ## Experience
